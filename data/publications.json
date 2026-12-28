@@ -1,0 +1,1390 @@
+[
+  {
+    "title": "The Weisfeiler–Leman Dimension of Planar Graphs is Two",
+    "authors": "Alejandro García, Pedro Montealegre, Martín Ríos-Wilson, Jorge Valenzuela",
+    "venue": "arXiv:2612.02788 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "submitted": "2026-12-01",
+    "updated": "2026-12-01",
+    "arxiv_id": "2612.02788",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2612.02788"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2612.02788"
+      }
+    ]
+  },
+  {
+    "title": "Is Probability Harder than Possibility? Complexity Dichotomies in Bootstrap Percolation",
+    "authors": "Rocco Ascone, Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "arXiv:2612.02322 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "submitted": "2026-12-01",
+    "updated": "2026-12-01",
+    "arxiv_id": "2612.02322",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2612.02322"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2612.02322"
+      }
+    ]
+  },
+  {
+    "title": "Lower Bounds for the Distributed Computation of Degeneracy and k-Core",
+    "authors": "Lélia Blin, Yan S. Couto, Cristina G. Fernandes, Pierre Fraigniaud, Marcos Kiwi, Pedro Montealegre, Ivan Rapaport",
+    "venue": "arXiv:2611.21511 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "submitted": "2026-11-16",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2611.21511"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2611.21511"
+      }
+    ]
+  },
+  {
+    "title": "Tight Bounds for Anonymous Parity Certification",
+    "authors": "Pedro Montealegre, Jorge Valenzuela",
+    "venue": "arXiv:2610.38829 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "submitted": "2026-10-28",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2610.38829"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.38829"
+      }
+    ]
+  },
+  {
+    "title": "On the Power of Alternating Local Certification with Constant-Size Certificates",
+    "authors": "Pedro Montealegre, Martín Ríos-Wilson, Jukka Suomela, Guillaume Theyssier",
+    "venue": "arXiv:2610.23694 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "submitted": "2026-10-16",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2610.23694"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.23694"
+      }
+    ]
+  },
+  {
+    "title": "The Two-Dimensional Majority Rule is P-Complete",
+    "authors": "Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "Symposium on Theoretical Aspects of Computer Science (STACS 2027)",
+    "year": 2027,
+    "kind": "Conference",
+    "submitted": "2026-10-03",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2610.04311"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.04311"
+      }
+    ],
+    "venue_url": "https://events.gwdg.de/event/1460/",
+    "status": "Accepted",
+    "accepted_at": "STACS 2027",
+    "status_source": "Acceptance reported by the author on 2026-12-28"
+  },
+  {
+    "title": "Distributed Model Checking on Graphs of Bounded Treedepth.",
+    "authors": "Fedor V. Fomin, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "Algorithmica 88(1): 10 (2026)",
+    "year": 2026,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s00453-025-01349-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2405.03321"
+      }
+    ]
+  },
+  {
+    "title": "On the complexity of freezing automata networks of bounded pathwidth.",
+    "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Guillaume Theyssier",
+    "venue": "Nat. Comput. 25(1): 1 (2026)",
+    "year": 2026,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s11047-025-10058-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2511.09297"
+      }
+    ]
+  },
+  {
+    "title": "Complexity of the freezing majority rule with L-shaped neighborhoods.",
+    "authors": "Pablo Concha-Vega, Eric Goles, Pedro Montealegre, Kévin Perrot",
+    "venue": "Theor. Comput. Sci. 1075: 115938 (2026)",
+    "year": 2026,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.tcs.2026.115938"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2509.16065"
+      }
+    ]
+  },
+  {
+    "title": "What Can Be Computed Locally Revisited: First-Order Logic on Sparse Graphs in Distributed Computing.",
+    "authors": "Lélia Blin, Fedor V. Fomin, Pierre Fraigniaud, Sylvain Gay, Petr A. Golovach, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "58th Annual ACM Symposium on Theory of Computing - STOC 2026 - Salt Lake City, UT, USA.",
+    "year": 2026,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://doi.org/10.1145/3798129.3800849"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dim.uchile.cl/~rapaport/stoc26.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Treewidth Computation and Courcelle's Theorem in the CONGEST Model",
+    "authors": "Benjamin Jauregui, Jason Li, Pedro Montealegre, Ioan Todinca",
+    "venue": "ACM Symposium on Principles of Distributed Computing - PODC 2026 - Egham, United Kingdom. pp. 25–35.",
+    "year": 2026,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://doi.org/10.1145/3796701.3815924"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1805.10708"
+      }
+    ]
+  },
+  {
+    "title": "On the Limits of Quantum Multiparty Simultaneous Communication",
+    "authors": "Pedro Montealegre, Ivan Rapaport, Jorge Valenzuela",
+    "venue": "CoRR abs/2609.10289 (2026)",
+    "year": 2026,
+    "kind": "Preprint",
+    "url": "https://dblp.org/rec/journals/corr/abs-2609-10289",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2609.10289"
+      }
+    ]
+  },
+  {
+    "title": "Shared Versus Private Randomness in Distributed Interactive Proofs.",
+    "authors": "Pedro Montealegre, Diego Ramírez-Romero, Ivan Rapaport",
+    "venue": "Algorithmica 87(3): 377-404 (2025)",
+    "year": 2025,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s00453-024-01288-3"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2006.16191"
+      }
+    ]
+  },
+  {
+    "title": "Compact distributed certification of geometric graph classes.",
+    "authors": "Benjamin Jauregui, Pedro Montealegre, Diego Ramírez-Romero, Ivan Rapaport",
+    "venue": "Journal of Computer and System Sciences 154: 103661 (2025)",
+    "year": 2025,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022000025000431?via%3Dihub"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2309.04789"
+      }
+    ]
+  },
+  {
+    "title": "Sandpiles prediction and crossover on ℤ² within Moore neighborhood.",
+    "authors": "Pablo Concha-Vega, Eric Goles, Pedro Montealegre, Kévin Perrot",
+    "venue": "Natural Computing 24(1): 29-66 (2025)",
+    "year": 2025,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s11047-024-10002-9"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://pageperso.lis-lab.fr/kevin.perrot/documents/crossing-moore-HAL.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Dynamical stability of threshold networks over undirected signed graphs.",
+    "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Sylvain Sené",
+    "venue": "Theoretical Computer Science 1042: 115229 (2025)",
+    "year": 2025,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304397525001677?via%3Dihub"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2309.01854"
+      }
+    ]
+  },
+  {
+    "title": "Recognizing Hereditary Properties in the Presence of Byzantine Nodes.",
+    "authors": "David Cifuentes-Núñez, Pedro Montealegre, Ivan Rapaport",
+    "venue": "29th International Conference on Principles of Distributed Systems - OPODIS 2025 - Iaşi, Romania.",
+    "year": 2025,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.26"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2312.07747"
+      }
+    ]
+  },
+  {
+    "title": "Deterministic Distributed DFS via Cycle Separators in Planar Graphs.",
+    "authors": "Benjamin Jauregui, Pedro Montealegre, Ivan Rapaport",
+    "venue": "ACM Symposium on Principles of Distributed Computing - PODC 2025 - Huatulco, Mexico",
+    "year": 2025,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/3732772.3733558"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2504.21620"
+      }
+    ]
+  },
+  {
+    "title": "Brief Announcement: Deciding FO Formulas Efficiently in Congested Networks.",
+    "authors": "Fedor V. Fomin, Pierre Fraigniaud, Petr A. Golovach, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "ACM Symposium on Principles of Distributed Computing - PODC 2025 - Huatulco, Mexico",
+    "year": 2025,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/3732772.3733507"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2411.14825"
+      }
+    ]
+  },
+  {
+    "title": "Brief Announcement: Strong and Hiding Distributed Certification of k-Coloring.",
+    "authors": "Augusto Modanese, Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "ACM Symposium on Principles of Distributed Computing - PODC 2025 - Huatulco, Mexico",
+    "year": 2025,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/3732772.3733546"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2502.13854"
+      }
+    ]
+  },
+  {
+    "title": "On the parameterized complexity of freezing dynamics",
+    "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Guillaume Theyssier",
+    "venue": "Advances in Applied Mathematics 157: 102706 (2024)",
+    "year": 2024,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S019688582400037X?via%3Dihub"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2005.11758"
+      }
+    ]
+  },
+  {
+    "title": "A Meta-Theorem for Distributed Certification.",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "Algorithmica 86(2): 585–612 (2024)",
+    "year": 2024,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://link.springer.com/article/10.1007/s00453-023-01185-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2112.03195"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Model Checking on Graphs of Bounded Treedepth.",
+    "authors": "Fedor V. Fomin, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "38th International Symposium on Distributed Computing - DISC 2024 - Madrid, Spain",
+    "year": 2024,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.25"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2405.03321"
+      }
+    ]
+  },
+  {
+    "title": "Brief Announcement: Distributed Model Checking on Graphs of Bounded Treedepth.",
+    "authors": "Fedor V. Fomin, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "43rd ACM Symposium on Principles of Distributed Computing - PODC 2024 - Nantes, France",
+    "year": 2024,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/3662158.3662793"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2405.03321"
+      }
+    ]
+  },
+  {
+    "title": "The Hardness of Local Certification of Finite-State Dynamics.",
+    "authors": "Diego Maldonado, Pedro Montealegre, Martín Ríos Wilson",
+    "venue": "16th Latin American Symposium - LATN 2024 - Puerto Varas, Chile",
+    "year": 2024,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-55598-5_4"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2312.12278"
+      }
+    ]
+  },
+  {
+    "title": "Local Certification of Majority Dynamics.",
+    "authors": "Diego Maldonado, Pedro Montealegre, Martín Ríos-Wilson, and Guillaume Theyssier",
+    "venue": "49th Int. Conf on Current Trends in Theory and Practice of Computer Science - SOFSEM 2024 - Cochem, Germany",
+    "year": 2024,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-52113-3_26"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2309.01852#:~:text=In%20majority%20voting%20dynamics%2C%20a,election%20between%20two%20possible%20choices."
+      }
+    ]
+  },
+  {
+    "title": "Symmetrizable Boolean networks",
+    "authors": "Juan Ángel Aledo, Eric Goles, Marco Montalva-Medel, Pedro Montealegre, Jose C. Valverde",
+    "venue": "Information Sciences 626, 787-804 (2023)",
+    "year": 2023,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0020025523000828"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/symmetrizable-boolean-networks.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Maximal Independent Set Computation Driven by Finite-State Dynamics",
+    "authors": "Eric Goles, Laura Leal, Pedro Montealegre, Ivan Rapaport, Martín Ríos-Wilson",
+    "venue": "International Journal of Parallel, Emergent and Distributed Systems 38(1): 85–97 (2023)",
+    "year": 2023,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1080/17445760.2022.2153248"
+      },
+      {
+        "label": "PDF",
+        "url": "https://www.dim.uchile.cl/~rapaport/maximal.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Local certification of graphs with bounded genus",
+    "authors": "Laurent Feuilloley, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Eric Rémila, Ioan Todinca",
+    "venue": "Discrete Applied Mathematics 325, 9-36 (2023)",
+    "year": 2023,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.dam.2022.10.004"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2007.08084"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Certification for Classes of Dense Graphs",
+    "authors": "Pierre Fraigniaud, Frédéric Mazoit, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "37th International Symposium on Distributed Computing - DISC 2023 - L’Aquila, Italy",
+    "year": 2023,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2023.20"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2307.14292"
+      }
+    ]
+  },
+  {
+    "title": "Energy-Efficient Distributed Algorithms for Synchronous Networks",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "30th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2023 - Alcalá de Henares, Spain",
+    "year": 2023,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-32733-9_21"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2301.11988"
+      }
+    ]
+  },
+  {
+    "title": "A Large Diffusion and Small Amplification Dynamics for Density Classification on Graphs",
+    "authors": "Laura Leal, Pedro Montealegre, Axel Osses, Ivan Rapaport",
+    "venue": "International Journal of Modern Physics C 34(5): 2350056 (2023; published online in 2022)",
+    "year": 2023,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.worldscientific.com/doi/10.1142/S0129183123500560"
+      },
+      {
+        "label": "PDF",
+        "url": "https://www.dim.uchile.cl/~rapaport/diffusion.pdf"
+      }
+    ]
+  },
+  {
+    "title": "A Meta-Theorem for Distributed Certification.",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "29th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2022 -Paderborn, Germany",
+    "year": 2022,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-09993-9_7"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2112.03195"
+      }
+    ]
+  },
+  {
+    "title": "Majority networks and consensus dynamics",
+    "authors": "Eric Goles, Pablo Medina, Pedro Montealegre, Julio Santivañez",
+    "venue": "Chaos, Solitons & Fractals 164, 112697 (2022)",
+    "year": 2022,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.chaos.2022.112697"
+      },
+      {
+        "label": "PDF (collection, 28 MB)",
+        "url": "https://industrial.uniandes.edu.co/sites/default/files/Revista9.pdf#page=29"
+      }
+    ]
+  },
+  {
+    "title": "Introducing the activity parameter for elementary cellular automata",
+    "authors": "Pablo Concha-Vega, Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Julio Santivañez",
+    "venue": "International Journal of Modern Physics C 33(9): 2250121 (2022)",
+    "year": 2022,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.worldscientific.com/doi/abs/10.1142/S0129183122501212"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/introducing-the-activity-parameter-for-elementary-cellular-automata.pdf"
+      }
+    ]
+  },
+  {
+    "title": "On the complexity of generalized Q2R automaton.",
+    "authors": "Eric Goles, Marco Montalva-Medel, Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "Advances in Applied Mathematics 138: 102355 (2022)",
+    "year": 2022,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0196885822000392"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2108.03335"
+      }
+    ]
+  },
+  {
+    "title": "Computational Complexity of Biased Diffusion-Limited Aggregation.",
+    "authors": "Nicolas Bitar, Eric Goles, Pedro Montealegre",
+    "venue": "SIAM J. Discret. Math. 36(1): 823-866 (2022)",
+    "year": 2022,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://epubs.siam.org/doi/abs/10.1137/18M1215815"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1904.10011"
+      }
+    ]
+  },
+  {
+    "title": "Computing Power of Hybrid Models in Synchronous Networks",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Pablo Paredes, Ivan Rapaport, Martín Ríos-Wilson, Ioan Todinca",
+    "venue": "26th International Conference on Principles of Distributed Systems - OPODIS 2022 - Brussels, Belgium",
+    "year": 2022,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2023/17640/pdf/LIPIcs-OPODIS-2022-20.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2208.02640"
+      }
+    ]
+  },
+  {
+    "title": "Brief Announcement: Computing Power of Hybrid Models in Synchronous Networks",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Pablo Paredes, Ivan Rapaport, Martín Ríos-Wilson, Ioan Todinca",
+    "venue": "36th International Symposium on Distributed Computing - DISC 2022 - Augusta, Georgia, USA",
+    "year": 2022,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2022/17234/pdf/LIPIcs-DISC-2022-43.pdf"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2208.02640"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Interactive Proofs for the Recognition of Some Geometric Intersection Graph Classes.",
+    "authors": "Benjamin Jauregui, Pedro Montealegre, Ivan Rapaport",
+    "venue": "29th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2022 -Paderborn, Germany",
+    "year": 2022,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-09993-9_12"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2112.03206"
+      }
+    ]
+  },
+  {
+    "title": "On the complexity of asynchronous freezing cellular automata.",
+    "authors": "Eric Goles, Diego Maldonado, Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "Information and Computation, 281, 104764 (2021).",
+    "year": 2021,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0890540121000791"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/pdf/1910.10882.pdf"
+      }
+    ]
+  },
+  {
+    "title": "The role of randomness in the broadcast congested clique model.",
+    "authors": "Florent Becker, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "Information and Computation, 281, 104669 (2021).",
+    "year": 2021,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.ic.2020.104669"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/paz52c1yinpivns/2020%20-%20The%20role%20of%20randomness%20in%20the%20broadcast%20congested%20clique.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Compact Distributed Certification of Planar Graphs.",
+    "authors": "Laurent Feuilloley, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Éric Rémilá, Ioan Todinca",
+    "venue": "Algorithmica 83(7): 2215-2244 (2021)",
+    "year": 2021,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s00453-021-00823-w"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2005.05863"
+      }
+    ]
+  },
+  {
+    "title": "Freezing sandpiles and Boolean threshold networks: Equivalence and complexity.",
+    "authors": "Eric Goles, Pedro Montealegre, Kévin Perrot",
+    "venue": "Adv. Appl. Math. 125: 102161 (2021)",
+    "year": 2021,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0196885820301640?dgcid=author"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2101.04204"
+      }
+    ]
+  },
+  {
+    "title": "Generating Boolean Functions on Totalistic Automata Networks.",
+    "authors": "Eric Goles, Andrew Adamatzky, Pedro Montealegre, Martín Ríos Wilson",
+    "venue": "Int. J. Unconv. Comput. 16(4): 343-391 (2021)",
+    "year": 2021,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.oldcitypublishing.com/journals/ijuc-home/ijuc-issue-contents/ijuc-volume-16-number-4-2021/ijuc-16-4-p-343-391/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2107.14799"
+      }
+    ]
+  },
+  {
+    "title": "Compact Distributed Interactive Proofs for the Recognition of Cographs and Distance-Hereditary Graphs.",
+    "authors": "Pedro Montealegre, Diego Ramírez-Romero, Ivan Rapaport",
+    "venue": "23rd International Symposium on Stabilization, Safety, and Security of Distributed Systems - SSS 2021.",
+    "year": 2021,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-91081-5_26"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2012.03185"
+      }
+    ]
+  },
+  {
+    "title": "On the Impact of Treewidth in the Computational Complexity of Freezing Dynamics.",
+    "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Guillaume Theyssier",
+    "venue": "17th Conference on Computability in Europe - CiE 2021 - Online",
+    "year": 2021,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-030-80049-9_24"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/pdf/2005.11758.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Computational Complexity of the Stability Problem for Elementary Cellular Automata.",
+    "authors": "Eric Goles, Fabiola Lobos, Pedro Montealegre, Eurico L. P. Ruivo, Pedro P. B. de Oliveira",
+    "venue": "J. Cellular Automata 15(4): 261-304 (2020)",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-15-number-4-2020/jca-15-4-p-261-304/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/jhlemk4kqbm01r6/2020%20-%20Computational%20Complexity%20of%20the%20Stability%20Problem%20for%20elementary%20CA.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Finding Connected Secluded Subgraphs.",
+    "authors": "Petr A. Golovach, Pinar Heggernes, Paloma Lima, Pedro Montealegre",
+    "venue": "Journal of Computer and System Sciences, 113: 101-124 (2020).",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.jcss.2020.05.006"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/qc639gwimw7uois/2020%20-%20Finding%20Connected%20Secluded%20Subgraphs.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "On the Effects of Firing Memory in the Dynamics of Conjunctive Networks",
+    "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson",
+    "venue": "Discrete and Continuous Dynamical Systems - A, 40(10): 5765-5793 (2020).",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.aimsciences.org/article/doi/10.3934/dcds.2020245"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/im44dym6wsqu0pz/2020%20-%20On%20the%20Efects%20of%20Firing%20Memory%20in%20the%20Dynamics%20of%20Conjunctive%20Networks.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Graph Reconstruction in the Congested Clique.",
+    "authors": "Pedro Montealegre, Sebastian Perez-Salazar, Ivan Rapaport and Ioan Todinca",
+    "venue": "Journal of Computer and System Sciences, 113: 1-17 (2020).",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.jcss.2020.04.004"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/e3z7nhd7rpl6u3d/2020%20-%20Graph%20Reconstruction%20in%20the%20Congested%20Clique.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "The Impact of Locality in the Broadcast Congested Clique Model.",
+    "authors": "Florent Becker, Pedro Montealegre, Ivan Rapaport, and Ioan Todinca",
+    "venue": "SIAM Journal on Discrete Mathematics 34-1 (2020), 682-700.",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1137/18M1233534"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/2yed83xmmd6ymuz/2020%20-%20The%20Impact%20of%20Locality%20in%20the%20Congested%20Clique%20Model.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "On the Complexity of the Stability Problem of Binary Freezing Totalistic Cellular Automata.",
+    "authors": "Eric Goles, Diego Maldonado, Pedro Montealegre, Nicolas Ollinger",
+    "venue": "Information and Computation, 274: 104535 (2020).",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.ic.2020.104535"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/cd1d6gsl6opeg0j/2020%20-%20On%20the%20Complexity%20of%20the%20Stability%20Problem%20of%20Binary%20Freezing%20Totalistic%20Cellular%20Automata.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "The Complexity of the Asynchronous Prediction of the Majority Automata.",
+    "authors": "Eric Goles, Pedro Montealegre",
+    "venue": "Information and Computation, 274: 104537 (2020).",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.ic.2020.104537"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/6g54qspcooswtrd/2020%20-%20The%20Complexity%20of%20the%20asyncrhonous%20prediction%20of%20the%20majority%20automata.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Competing activists Political polarization.",
+    "authors": "Bötther, Lucas, Pedro Montealegre, Eric Goles, and Hans Gersbach",
+    "venue": "Physica A: Statistical Mechanics and its Applications 545 (2020): 123713.",
+    "year": 2020,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.physa.2019.123713"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/pdf/1910.14531.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Shared vs Private Randomness in Distributed Interactive Proofs.",
+    "authors": "Pedro Montealegre, Diego Ramírez-Romero, Ivan Rapaport",
+    "venue": "31st International Symposium on Algorithms and Computation - ISAAC 2020 - Online",
+    "year": 2020,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2020/13395/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2006.16191"
+      }
+    ]
+  },
+  {
+    "title": "Compact Distributed Certification of Planar Graphs",
+    "authors": "Laurent Feuilloley, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Éric Rémila, and Ioan Todinca",
+    "venue": ". 39th ACM Symposium on Principles of Distributed Computing - PODC 2020 - Online",
+    "year": 2020,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/3382734.3404505"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2005.05863"
+      }
+    ]
+  },
+  {
+    "title": "Beyond Classes of Graphs with few Minimal Separators: FPT Results Through Potential Maximal Cliques.",
+    "authors": "Mathieu Liedloff, Pedro Montealegre, Ioan Todinca",
+    "venue": "Algorithmica 81(3): 986–1005 (2019)",
+    "year": 2019,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s00453-018-0453-2"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/pw3s3h2mpqkg9oy/2019%20-%20Beyond%20Classes%20of%20Graphs%20with%20few%20Minimal%20Separators.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "On Distributed Merlin-Arthur Decision Protocols",
+    "authors": "Pierre Fraigniaud, Pedro Montealegre, Rotem Oshman, Ivan Rapaport, and Ioan Todinca",
+    "venue": "26th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2019 - L'Aquila, Italy",
+    "year": 2019,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-24922-9_16"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/sh/1smmoy94i7r7wxi/AABHfvzTsBYO9N-Cpumk4Al5a?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "On the effects of firing memory in the dynamics of conjunctive networks",
+    "authors": "Eric Goles, Pedro Montealegre and Martín Ríos Wilson",
+    "venue": "25th International Workshop on Cellular Automata and Discrete Complex Systems AUTOMATA 2019 - Guadalajara, Mexico",
+    "year": 2019,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-20981-0_1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1901.09789"
+      }
+    ]
+  },
+  {
+    "title": "Mining a Class of Decision Problems for One-dimensional Cellular Automata.",
+    "authors": "Fabiola Lobos, Eric Goles, Eurico L. P. Ruivo, Pedro P. B. de Oliveira, Pedro Montealegre",
+    "venue": "J. Cellular Automata 13(5-6): 393-405 (2018)",
+    "year": 2018,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-13-number-5-6-2018/jca-13-5-6-p-393-405/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/muqcd2yw0i5kq28/2018%20-%20Mining%20a%20Class%20of%20Decision%20Problems.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Fixing Improper Colorings of Graphs.",
+    "authors": "Valentin Garnero, Konstanty Junosza-Szaniawski, Mathieu Liedloff, Pedro Montealegre, Pawel Rzazewski",
+    "venue": "Theoretical Computer Science 711: 66-78 (2018)",
+    "year": 2018,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.tcs.2017.11.013"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/o9c37kxti67ubu6/2018%20-%20Fixing%20improper%20colorings%20of%20graphs.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Algorithms parameterized by vertex cover and modular width, through potential maximal cliques.",
+    "authors": "Fedor V. Fomin, Mathieu Liedloff, Pedro Montealegre, Ioan Todinca",
+    "venue": "Algorithmica 80(4): 1146-1169 (2018)",
+    "year": 2018,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1007/s00453-017-0297-1"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/4pu7q94p0h40qkg/2018%20-%20Algorithms%20Parameterized%20by%20Vertex%20Cover%20and%20Modular%20Width.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "On the complexity of two-dimensional signed majority cellular automata.",
+    "authors": "Eric Goles, Pedro Montealegre, Kévin Perrot, Guillaume Theyssier",
+    "venue": "Journal of Computer and System Sciences, 91: 1-32 (2018)",
+    "year": 2018,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.jcss.2017.07.010"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://hal.archives-ouvertes.fr/hal-01472161v2/document"
+      }
+    ]
+  },
+  {
+    "title": "Two Rounds Are Enough for Reconstructing Any Graph (Class) in the Congested Clique Model.",
+    "authors": "Pedro Montealegre, Sebastian Perez-Salazar, Ivan Rapaport, Ioan Todinca",
+    "venue": "25th Int. Col. on Struc. Info. and Communication Complexity - SIROCCO 2018 - Ma'ale HaHamisha, Israel",
+    "year": 2018,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-01325-7_15"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/9klrn500du9ene2/2018%20-%20Two%20Rounds%20are%20Enough%20for%20Reconstructing.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "The Impact of Locality on the Detection of Cycles in the Broadcast Congested Clique Model.",
+    "authors": "Florent Becker, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "13th Latin American Symposium in Theoretical Informatics - LATIN 2018 - Buenos Aires, Argentina",
+    "year": 2018,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-77404-6_11"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/smfu39hgnql4kym/2018%20-%20The%20Impact%20of%20Locality%20on%20the%20Detection%20of%20Cycles%20in%20the%20Broadcast%20Congested%20Clique%20Model.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Fast-Parallel Algorithms for Freezing Totalistic Asynchronous Cellular Automata.",
+    "authors": "Eric Goles, Diego Maldonado, Pedro Montealegre, Nicolas Ollinger",
+    "venue": "14th International Conference on Cellular Automata for Research and Industry - ACRI 2018 - Como, Italy.",
+    "year": 2018,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-99813-8_37"
+      },
+      {
+        "label": "Thesis chapter",
+        "url": "https://theses.univ-orleans.fr/public/2018ORLE2027_vm.pdf#page=123"
+      }
+    ]
+  },
+  {
+    "title": "Finding Connected Secluded Subgraphs.",
+    "authors": "Petr A. Golovach, Pinar Heggernes, Paloma Lima, Pedro Montealegre",
+    "venue": "12th International Symposium on Parameterized and Exact Computation - IPEC 2017 - Vienna, Austria.",
+    "year": 2017,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2018/8562/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/qc639gwimw7uois/2020%20-%20Finding%20Connected%20Secluded%20Subgraphs.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Three notes on distributed property testing.",
+    "authors": "Guy Even, Orr Fischer, Pierre Fraigniaud, Tzlil Gonen, Reut Levi, Moti Medina, Pedro Montealegre, Denis Olivetti, Rotem Oshman, Ivan Rapaport and Ioan Todinca",
+    "venue": "31st International Symposium on Distributed Computing - DISC 2017 - Vienna, Austria.",
+    "year": 2017,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2017/7984/"
+      },
+      {
+        "label": "PDF",
+        "url": "https://drops.dagstuhl.de/opus/volltexte/2017/7984/pdf/LIPIcs-DISC-2017-15.pdf"
+      }
+    ]
+  },
+  {
+    "title": "On the computational complexity of the freezing non-strict majority automata.",
+    "authors": "Eric Goles, Diego Maldonado, Pedro Montealegre, Nicolas Ollinger",
+    "venue": "23rd International Workshop on Cellular Automata and Discrete Complex Systems - AUTOMATA 2017 - Milan, Italy.",
+    "year": 2017,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-58631-1_9"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/sh9l6epcj6hx9as/2017%20-%20On%20the%20Computational%20Complexity%20of%20the%20Freezing%20Non-strict%20Majority%20Automata.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Naming Game Automata Networks.",
+    "authors": "Eric Goles, Pedro Montealegre, Javier Vera",
+    "venue": "Journal of Cellular Automata 11(5-6): 497-521 (2016).",
+    "year": 2016,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-11-number-5-6-2016/jca-11-5-6-p-497-521/"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/k349y4xznydm2q3/2016%20-%20Naming%20Game%20Automata%20Networks.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "PSPACE-completeness of majority automata networks.",
+    "authors": "Eric Goles, Pedro Montealegre, Ville Salo, Ilkka Törmä",
+    "venue": "Theoretical Computer Science 609:118-128 (2016).",
+    "year": 2016,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.tcs.2015.09.014"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/mnhn4xvvd9mabcs/2016%20-%20PSPACE-completeness%20of%20majority%20automata%20networks.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Deterministic graph connectivity in the broadcast congested clique.",
+    "authors": "Pedro Montealegre, Ioan Todinca",
+    "venue": "35th ACM SIGACT-SIGOPS Symposium on Principles of Distributed Computing - PODC 2016 - Chicago, Illinois, USA.",
+    "year": 2016,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://dl.acm.org/doi/10.1145/2933057.2933066"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1602.04095"
+      }
+    ]
+  },
+  {
+    "title": "A Fast Parallel Algorithm for the Robust Prediction of the Two-Dimensional Strict Majority Automaton.",
+    "authors": "Eric Goles, Pedro Montealegre",
+    "venue": "12th International Conference on Cellular Automata for Research and Industry - ACRI 2016 - Fez, Morocco. pp. 166–175.",
+    "year": 2016,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-44365-2_16"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/robust-prediction-strict-majority-automaton-2016.pdf"
+      }
+    ]
+  },
+  {
+    "title": "On distance-d Independent Set and other problems in graphs with few minimal separators.",
+    "authors": "Pedro Montealegre, Ioan Todinca",
+    "venue": "42nd International Workshop on Graph-Theoretic Concepts in Computer Science - WG 2016 - Istanbul, Turkey.",
+    "year": 2016,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-662-53536-3_16"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1607.04545"
+      }
+    ]
+  },
+  {
+    "title": "The complexity of the majority rule on planar graphs.",
+    "authors": "Eric Goles, Pedro Montealegre",
+    "venue": "Advances in Applied Mathematics 64: 111-123 (2015).",
+    "year": 2015,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.aam.2014.11.005"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/mwg5t2ccz91ibs8/2015%20-%20The%20Complexity%20of%20the%20majority%20rule%20on%20planar%20graphs.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Beyond classes of graphs with few minimal separators: FPT results through potential maximal cliques.",
+    "authors": "Mathieu Liedloff, Pedro Montealegre, Ioan Todinca",
+    "venue": "41st International Workshop on Graph Theoretic Concepts in Computer Science - WG 2015 - Munich, Germany.",
+    "year": 2015,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-662-53174-7_35"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/pw3s3h2mpqkg9oy/2019%20-%20Beyond%20Classes%20of%20Graphs%20with%20few%20Minimal%20Separators.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Computational complexity of threshold automata networks under different updating schemes.",
+    "authors": "Eric Goles, Pedro Montealegre",
+    "venue": "Theoretical Computer Science 559: 3-19 (2014).",
+    "year": 2014,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.tcs.2014.09.010"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/3w7m96xj0qracch/2014%20-%20Computational%20complexity%20of%20threshold%20automata%20networks%20under%20different%20updating%20schemes.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "The Simultaneous Number-in-Hand Communication Model for Networks: Private Coins, Public Coins and Determinism.",
+    "authors": "Florent Becker, Pedro Montealegre, Ivan Rapaport, Ioan Todinca",
+    "venue": "21th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2014 - Hida Takayama, Japan.",
+    "year": 2014,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-09620-9_8"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/ug6zm2f2ddl15wo/2014%20-%20The%20simultaneous%20number-in-hand%20communication%20model%20for%20networks-%20private%20coins%2C%20public%20coins%20and%20determinism.pdf?dl=0"
+      }
+    ]
+  },
+  {
+    "title": "Algorithms parameterized by vertex cover and modular width, through potential maximal cliques.",
+    "authors": "Fedor V. Fomin, Mathieu Liedloff, Pedro Montealegre, Ioan Todinca",
+    "venue": "14th Scandinavian Symposium and Workshops - SWAT 2014 - Copenhagen, Denmark.",
+    "year": 2014,
+    "kind": "Conference",
+    "links": [
+      {
+        "label": "Proceedings version",
+        "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-08404-6_16"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1404.3882"
+      }
+    ]
+  },
+  {
+    "title": "The complexity of the bootstrap percolation and other problems.",
+    "authors": "Eric Goles, Pedro Montealegre, Ioan Todinca",
+    "venue": "Theoretical Computer Science 504: 73-82 (2013).",
+    "year": 2013,
+    "kind": "Journal",
+    "links": [
+      {
+        "label": "Journal version",
+        "url": "https://doi.org/10.1016/j.tcs.2012.08.001"
+      },
+      {
+        "label": "Preprint",
+        "url": "https://www.dropbox.com/s/b6i35ntzw21tcgn/2013%20-%20The%20complexity%20of%20the%20bootstraping%20percolation%20and%20other%20problems.pdf?dl=0"
+      }
+    ]
+  }
+]

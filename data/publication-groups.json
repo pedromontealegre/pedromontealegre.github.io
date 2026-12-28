@@ -1,0 +1,182 @@
+[
+  {
+    "id": "treedepth-model-checking",
+    "versions": [
+      "https://doi.org/10.1007/s00453-025-01349-1",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.25",
+      "https://dl.acm.org/doi/10.1145/3662158.3662793"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2405.03321"
+    ],
+    "evidence": "Same title, authors and arXiv record in the CV and original website."
+  },
+  {
+    "id": "local-fo-logic",
+    "versions": [
+      "https://doi.org/10.1145/3798129.3800849",
+      "https://dl.acm.org/doi/10.1145/3732772.3733507"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2411.14825",
+      "https://www.dim.uchile.cl/~rapaport/stoc26.pdf"
+    ],
+    "evidence": "The PODC brief announcement links to arXiv:2411.14825; its revised title and authors match the STOC paper. Preserve both author lists."
+  },
+  {
+    "id": "shared-private-randomness",
+    "versions": [
+      "https://doi.org/10.1007/s00453-024-01288-3",
+      "https://drops.dagstuhl.de/opus/volltexte/2020/13395/"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2006.16191"
+    ],
+    "evidence": "Shared arXiv record and authors; Versus/vs title variation."
+  },
+  {
+    "id": "parameterized-freezing-dynamics",
+    "versions": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S019688582400037X?via%3Dihub",
+      "https://link.springer.com/chapter/10.1007/978-3-030-80049-9_24"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2005.11758"
+    ],
+    "evidence": "Both published versions link to the same arXiv record; journal title changed."
+  },
+  {
+    "id": "certification-meta-theorem",
+    "versions": [
+      "https://link.springer.com/article/10.1007/s00453-023-01185-1",
+      "https://link.springer.com/chapter/10.1007/978-3-031-09993-9_7"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2112.03195"
+    ],
+    "evidence": "Same title, authors and arXiv record."
+  },
+  {
+    "id": "hybrid-models",
+    "versions": [
+      "https://drops.dagstuhl.de/opus/volltexte/2023/17640/pdf/LIPIcs-OPODIS-2022-20.pdf",
+      "https://drops.dagstuhl.de/opus/volltexte/2022/17234/pdf/LIPIcs-DISC-2022-43.pdf"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2208.02640"
+    ],
+    "evidence": "Full conference paper and brief announcement share title, authors and arXiv record."
+  },
+  {
+    "id": "asynchronous-freezing-ca",
+    "versions": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0890540121000791",
+      "https://link.springer.com/chapter/10.1007%2F978-3-319-99813-8_37"
+    ],
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0890540121000791"
+    ],
+    "evidence": "The journal footnote explicitly identifies preliminary results at ACRI 2018. Preserve different author lists."
+  },
+  {
+    "id": "broadcast-randomness",
+    "versions": [
+      "https://doi.org/10.1016/j.ic.2020.104669",
+      "https://link.springer.com/chapter/10.1007%2F978-3-319-09620-9_8"
+    ],
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0890540120301619"
+    ],
+    "evidence": "The journal footnote identifies a preliminary version at SIROCCO 2014."
+  },
+  {
+    "id": "planar-certification",
+    "versions": [
+      "https://doi.org/10.1007/s00453-021-00823-w",
+      "https://dl.acm.org/doi/10.1145/3382734.3404505"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2005.05863"
+    ],
+    "evidence": "Same title, authors and arXiv record."
+  },
+  {
+    "id": "connected-secluded-subgraphs",
+    "versions": [
+      "https://doi.org/10.1016/j.jcss.2020.05.006",
+      "https://drops.dagstuhl.de/opus/volltexte/2018/8562/"
+    ],
+    "sources": [
+      "https://doi.org/10.1016/j.jcss.2020.05.006"
+    ],
+    "evidence": "Same title, authors and full-text link in the original website."
+  },
+  {
+    "id": "firing-memory",
+    "versions": [
+      "https://www.aimsciences.org/article/doi/10.3934/dcds.2020245",
+      "https://link.springer.com/chapter/10.1007%2F978-3-030-20981-0_1"
+    ],
+    "sources": [
+      "https://www.aimsciences.org/article/doi/10.3934/dcds.2020245"
+    ],
+    "evidence": "The journal explicitly identifies preliminary results at AUTOMATA 2019."
+  },
+  {
+    "id": "graph-reconstruction",
+    "versions": [
+      "https://doi.org/10.1016/j.jcss.2020.04.004",
+      "https://link.springer.com/chapter/10.1007%2F978-3-030-01325-7_15"
+    ],
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0022000018306329"
+    ],
+    "evidence": "The journal footnote identifies the preliminary version at SIROCCO 2018."
+  },
+  {
+    "id": "broadcast-locality",
+    "versions": [
+      "https://doi.org/10.1137/18M1233534",
+      "https://link.springer.com/chapter/10.1007%2F978-3-319-77404-6_11",
+      "https://dl.acm.org/doi/10.1145/2933057.2933066"
+    ],
+    "sources": [
+      "https://www.dim.uchile.cl/~rapaport/loc.pdf"
+    ],
+    "evidence": "The first-page journal footnote identifies preliminary results at PODC 2016 and LATIN 2018. Preserve each author list."
+  },
+  {
+    "id": "freezing-totalistic-stability",
+    "versions": [
+      "https://doi.org/10.1016/j.ic.2020.104535",
+      "https://link.springer.com/chapter/10.1007%2F978-3-319-58631-1_9"
+    ],
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0890540120300237"
+    ],
+    "evidence": "The journal footnote identifies preliminary results at AUTOMATA 2017."
+  },
+  {
+    "id": "minimal-separators",
+    "versions": [
+      "https://doi.org/10.1007/s00453-018-0453-2",
+      "https://link.springer.com/chapter/10.1007%2F978-3-662-53174-7_35"
+    ],
+    "sources": [
+      "https://doi.org/10.1007/s00453-018-0453-2"
+    ],
+    "evidence": "Same title, authors and full-text link in the original website."
+  },
+  {
+    "id": "vertex-cover-modular-width",
+    "versions": [
+      "https://doi.org/10.1007/s00453-017-0297-1",
+      "https://link.springer.com/chapter/10.1007%2F978-3-319-08404-6_16"
+    ],
+    "sources": [
+      "https://doi.org/10.1007/s00453-017-0297-1",
+      "https://arxiv.org/abs/1404.3882"
+    ],
+    "evidence": "Same title and authors in the CV and original website."
+  }
+]

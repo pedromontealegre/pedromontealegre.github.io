@@ -1,0 +1,243 @@
+{
+  "editorial_boards": [
+    {
+      "title": "Theoretical Computer Science (TCS)",
+      "role": "Editor",
+      "since": 2027,
+      "period_label": "from 2027",
+      "url": "https://www.sciencedirect.com/journal/theoretical-computer-science"
+    },
+    {
+      "title": "Natural Computing",
+      "since": 2026,
+      "url": "https://link.springer.com/journal/11047"
+    },
+    {
+      "title": "International Journal of Modern Physics C (IJMPC)",
+      "since": 2018,
+      "url": "https://www.worldscientific.com/worldscinet/ijmpc"
+    }
+  ],
+  "evaluation_terms": [
+    {
+      "title": "FONDECYT (Chile) — Mathematics Evaluation Group for Postdoctoral, Iniciación and Regular projects",
+      "start": 2024,
+      "end": 2026
+    }
+  ],
+  "program_committees": [
+    {
+      "title": "ACM Symposium on Principles of Distributed Computing (PODC)",
+      "years": [
+        2026
+      ],
+      "url": "https://www.podc.org/podc2026/"
+    },
+    {
+      "title": "International Workshop on Combinatorial Algorithms (IWOCA)",
+      "years": [
+        2026
+      ],
+      "url": "https://iwoca2026.limos.fr"
+    },
+    {
+      "title": "Scandinavian Symposium on Algorithm Theory (SWAT)",
+      "years": [
+        2026
+      ],
+      "url": "https://swat2026.compute.dtu.dk"
+    },
+    {
+      "title": "Conferencia Latinoamericana de Informática (CLEI)",
+      "years": [
+        2026,
+        2025
+      ],
+      "urls": {
+        "2026": "https://conferencia2026.clei.org/",
+        "2025": "https://conferencia2025.clei.org/en/home/"
+      }
+    },
+    {
+      "title": "International Workshop on Cellular Automata and Discrete Complex Systems (AUTOMATA)",
+      "years": [
+        2026,
+        2025,
+        2024
+      ],
+      "urls": {
+        "2026": "https://automataandacri2026.ugent.be/automata/",
+        "2025": "https://automata-wan-2025.univ-lille.fr/automata/committees",
+        "2024": "https://automata2024.webspace.durham.ac.uk/committees/"
+      }
+    },
+    {
+      "title": "Latin American Symposium on Theoretical Informatics (LATIN)",
+      "years": [
+        2024
+      ],
+      "url": "https://latin2024.cmm.uchile.cl"
+    },
+    {
+      "title": "International Symposium on Distributed Computing (DISC)",
+      "years": [
+        2027,
+        2023
+      ],
+      "urls": {
+        "2023": "https://www.disc-conference.org/wp/disc2023/"
+      }
+    },
+    {
+      "title": "International Colloquium on Structural Information and Communication Complexity (SIROCCO)",
+      "years": [
+        2023
+      ],
+      "url": "https://sirocco2023.networks.imdea.org/"
+    },
+    {
+      "title": "International Conference on Principles of Distributed Systems (OPODIS)",
+      "years": [
+        2020
+      ],
+      "url": "https://opodis2020.unistra.fr/"
+    },
+    {
+      "title": "International Symposium on Parameterized and Exact Computation (IPEC)",
+      "years": [
+        2027
+      ]
+    }
+  ],
+  "research_evaluation": [
+    {
+      "title": "FONDECYT (Chile) — Inter/Trans-disciplinary Evaluation Group for Exploración projects",
+      "years": [
+        2025
+      ]
+    },
+    {
+      "title": "Agence Nationale de la Recherche (ANR, France)",
+      "years": [
+        2025
+      ],
+      "url": "https://anr.fr/fr/lanr/nous-connaitre/missions/"
+    },
+    {
+      "title": "Dutch Research Council (NWO, Netherlands) — Talent Programme, Veni, Science domain",
+      "years": [
+        2025
+      ],
+      "url": "https://www.nwo.nl/sites/nwo/files/media-files/Call%20for%20Proposals%20Veni%202025_EN.pdf"
+    },
+    {
+      "title": "National Science Centre (Poland)",
+      "years": [
+        2025
+      ],
+      "url": "https://www.ncn.gov.pl/en/o-ncn/zadania-ncn"
+    }
+  ],
+  "organization": [
+    {
+      "title": "XXII Summer School on Discrete Mathematics — Viña del Mar, Chile",
+      "years": [
+        2027
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2027/"
+    },
+    {
+      "title": "XXI Summer School on Discrete Mathematics — Viña del Mar, Chile",
+      "years": [
+        2026
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2026/"
+    },
+    {
+      "title": "XX Summer School on Discrete Mathematics — Viña del Mar, Chile",
+      "years": [
+        2025
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2025/"
+    },
+    {
+      "title": "XIX Summer School on Discrete Mathematics — Valparaíso, Chile",
+      "years": [
+        2024
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2024/"
+    },
+    {
+      "title": "XVIII Summer School on Discrete Mathematics — Valparaíso, Chile (chair)",
+      "years": [
+        2023
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2023/index.html"
+    },
+    {
+      "title": "The Factory workshop — Santiago, Chile",
+      "years": [
+        2021,
+        2020,
+        2019,
+        2017
+      ],
+      "urls": {
+        "2021": "https://sites.google.com/view/the-automata-factory/home",
+        "2020": "https://theautomatafactory.wixsite.com/2020",
+        "2019": "https://theautomatafactory.wixsite.com/2019",
+        "2017": "https://theautomatafactory.wixsite.com/2017"
+      }
+    },
+    {
+      "title": "IEEE International Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) — web chair",
+      "years": [
+        2020
+      ],
+      "url": "https://doi.org/10.1109/CIBCB48159.2020",
+      "link_note": "Official IEEE proceedings; the original cibcb2020.uai.cl host did not resolve during verification."
+    },
+    {
+      "title": "XXXII Jornadas Matemáticas de la Zona Sur — discrete mathematics session, Punta Arenas, Chile",
+      "years": [
+        2019
+      ],
+      "url": "https://www.jmzs.cl/2019/invitados/sesiones.php"
+    },
+    {
+      "title": "XIV Summer School on Discrete Mathematics — Valparaíso, Chile",
+      "years": [
+        2019
+      ],
+      "url": "https://eventos.cmm.uchile.cl/discretas2019/"
+    },
+    {
+      "title": "International Symposium on Theoretical Aspects of Computer Science (STACS)",
+      "years": [
+        2016
+      ],
+      "url": "https://www.univ-orleans.fr/lifo/events/STACS2016/"
+    },
+    {
+      "title": "Journées Graphes et Algorithmes (JGA)",
+      "years": [
+        2015
+      ],
+      "url": "https://www.univ-orleans.fr/lifo/evenements/JGA2015/"
+    },
+    {
+      "title": "École Jeunes Chercheurs en Informatique-Mathématique (EJC-IM)",
+      "years": [
+        2015
+      ],
+      "url": "https://www.univ-orleans.fr/lifo/evenements/EJCIM2015/"
+    },
+    {
+      "title": "International Workshop on Graph-Theoretic Concepts in Computer Science (WG)",
+      "years": [
+        2014
+      ],
+      "url": "https://www.univ-orleans.fr/lifo/evenements/WG2014/"
+    }
+  ]
+}

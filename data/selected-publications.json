@@ -1,0 +1,108 @@
+{
+  "status": "Selection revised following the author’s instructions",
+  "reviewed_on": "2026-12-28",
+  "scholar_url": "https://scholar.google.com/citations?user=yCePkkQAAAAJ&hl=en&sortby=citedby",
+  "criteria": "PODC/STOC works and selected well-cited works, excluding works coauthored with Eric Goles and works whose only published version is a Brief Announcement. Includes The Two-Dimensional Majority Rule is P-Complete, accepted at STACS 2027 according to the author. Scholar counts remain the dated observations for the retained entries and are not summed across versions.",
+  "works": [
+    {
+      "version_url": "https://arxiv.org/abs/2610.04311",
+      "title": "The Two-Dimensional Majority Rule is P-Complete",
+      "reason": [
+        "Accepted at STACS 2027, reported by the author on 2026-12-28",
+        "Explicitly added to Selected by the author"
+      ]
+    },
+    {
+      "version_url": "https://doi.org/10.1007/s00453-025-01349-1",
+      "title": "Distributed Model Checking on Graphs of Bounded Treedepth.",
+      "reason": [
+        "PODC/STOC version"
+      ]
+    },
+    {
+      "version_url": "https://doi.org/10.1145/3798129.3800849",
+      "title": "What Can Be Computed Locally Revisited: First-Order Logic on Sparse Graphs in Distributed Computing.",
+      "reason": [
+        "PODC/STOC version"
+      ]
+    },
+    {
+      "version_url": "https://doi.org/10.1145/3796701.3815924",
+      "title": "Distributed Treewidth Computation and Courcelle's Theorem in the CONGEST Model",
+      "reason": [
+        "PODC/STOC version"
+      ]
+    },
+    {
+      "version_url": "https://dl.acm.org/doi/10.1145/3732772.3733558",
+      "title": "Deterministic Distributed DFS via Cycle Separators in Planar Graphs.",
+      "reason": [
+        "PODC/STOC version"
+      ]
+    },
+    {
+      "version_url": "https://doi.org/10.1007/s00453-021-00823-w",
+      "title": "Compact Distributed Certification of Planar Graphs.",
+      "reason": [
+        "PODC/STOC version",
+        "One of the six most-cited entries in the reviewed Google Scholar profile"
+      ],
+      "scholar": {
+        "profile_rank": 2,
+        "title": "Compact distributed certification of planar graphs",
+        "citations": 54,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yCePkkQAAAAJ&pagesize=100&citation_for_view=yCePkkQAAAAJ:hC7cP41nSMkC"
+      }
+    },
+    {
+      "version_url": "https://doi.org/10.1137/18M1233534",
+      "title": "The Impact of Locality in the Broadcast Congested Clique Model.",
+      "reason": [
+        "PODC/STOC version"
+      ]
+    },
+    {
+      "version_url": "https://drops.dagstuhl.de/opus/volltexte/2017/7984/",
+      "title": "Three notes on distributed property testing.",
+      "reason": [
+        "One of the six most-cited entries in the reviewed Google Scholar profile"
+      ],
+      "scholar": {
+        "profile_rank": 1,
+        "title": "Three notes on distributed property testing",
+        "citations": 60,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yCePkkQAAAAJ&pagesize=100&citation_for_view=yCePkkQAAAAJ:8k81kl-MbHgC"
+      }
+    },
+    {
+      "version_url": "https://doi.org/10.1007/s00453-017-0297-1",
+      "title": "Algorithms parameterized by vertex cover and modular width, through potential maximal cliques.",
+      "reason": [
+        "One of the six most-cited entries in the reviewed Google Scholar profile"
+      ],
+      "scholar": {
+        "profile_rank": 4,
+        "title": "Algorithms parameterized by vertex cover and modular width, through potential maximal cliques",
+        "citations": 43,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yCePkkQAAAAJ&pagesize=100&citation_for_view=yCePkkQAAAAJ:u-x6o8ySG0sC"
+      }
+    },
+    {
+      "version_url": "https://link.springer.com/article/10.1007/s00453-023-01185-1",
+      "title": "A Meta-Theorem for Distributed Certification.",
+      "reason": [
+        "One of the six most-cited entries in the reviewed Google Scholar profile"
+      ],
+      "scholar": {
+        "profile_rank": 5,
+        "title": "A Meta-Theorem for Distributed Certification",
+        "citations": 41,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yCePkkQAAAAJ&pagesize=100&citation_for_view=yCePkkQAAAAJ:KxtntwgDAa4C"
+      }
+    }
+  ],
+  "excluded_authors": [
+    "Eric Goles"
+  ],
+  "exclude_only_brief_announcements": true
+}
