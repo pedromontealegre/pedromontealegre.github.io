@@ -978,6 +978,10 @@
         "url": "https://doi.org/10.1016/j.jcss.2020.05.006"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1710.10979"
+      },
+      {
         "label": "PDF (author version)",
         "url": "papers/finding-connected-secluded-subgraphs-2020-journal-author-manuscript.pdf"
       }
@@ -1327,6 +1331,10 @@
       {
         "label": "Proceedings version",
         "url": "https://drops.dagstuhl.de/opus/volltexte/2018/8562/"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1710.10979"
       },
       {
         "label": "PDF (published version)",
