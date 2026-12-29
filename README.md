@@ -137,7 +137,7 @@ abstract links remain useful version references; downloads use local copies.
 The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-The current inventory has 120 local PDFs, including older URLs retained unchanged
+The current inventory has 123 local PDFs, including older URLs retained unchanged
 for compatibility. The author's Archivo.zip supplies preferred downloads for 35
 bibliographic versions: 24 publisher PDFs and 11 author manuscripts. Published
 copies take precedence over manuscript alternatives of the same publication;
@@ -148,7 +148,7 @@ conference manuscript download is omitted from a grouped entry when its final
 journal PDF is available above; its bibliographic reference remains visible.
 The ZIP contains 49 PDF entries (40 distinct contents); duplicate copies and older
 manuscript revisions do not override the corresponding final copies. Original
-bytes are preserved. Twelve subsequent author-supplied publisher PDFs complete
+bytes are preserved. Fifteen subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity
@@ -159,10 +159,13 @@ Revisited), and TCS 2026 (Complexity of the freezing majority rule with L-shaped
 neighborhoods), JCSS 2025 (Compact distributed certification of geometric graph
 classes), and TCS 2025 (Dynamical stability of threshold networks over undirected
 signed graphs), OPODIS 2025 (Recognizing Hereditary Properties), and PODC 2025
-(Brief Announcement: Deciding FO Formulas Efficiently in Congested Networks).
+(Brief Announcement: Deciding FO Formulas Efficiently in Congested Networks),
+PODC 2025 (Deterministic Distributed DFS via Cycle Separators in Planar Graphs),
+PODC 2024 (Brief Announcement: Distributed Model Checking), and DISC 2024
+(Distributed Model Checking on Graphs of Bounded Treedepth).
 The PODC 2016 title is corrected
 from the PDF. That BA is a secondary reference within a selected journal work;
-works whose only publication is a BA remain excluded from Selected. Twelve subsequent author-supplied publisher PDFs complete
+works whose only publication is a BA remain excluded from Selected. Fifteen subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity
@@ -173,7 +176,10 @@ Revisited), and TCS 2026 (Complexity of the freezing majority rule with L-shaped
 neighborhoods), JCSS 2025 (Compact distributed certification of geometric graph
 classes), and TCS 2025 (Dynamical stability of threshold networks over undirected
 signed graphs), OPODIS 2025 (Recognizing Hereditary Properties), and PODC 2025
-(Brief Announcement: Deciding FO Formulas Efficiently in Congested Networks).
+(Brief Announcement: Deciding FO Formulas Efficiently in Congested Networks),
+PODC 2025 (Deterministic Distributed DFS via Cycle Separators in Planar Graphs),
+PODC 2024 (Brief Announcement: Distributed Model Checking), and DISC 2024
+(Distributed Model Checking on Graphs of Bounded Treedepth).
 The PODC 2016 title is corrected
 from the PDF. That BA is a secondary reference within a selected journal work;
 works whose only publication is a BA remain excluded from Selected. Do not replace these author-supplied files with arXiv copies.

@@ -1210,6 +1210,36 @@
       "versions": [
         "https://dl.acm.org/doi/10.1145/3732772.3733507"
       ]
+    },
+    {
+      "path": "papers/deterministic-distributed-dfs-via-cycle-separators-in-planar-graphs-2025-conference-published.pdf",
+      "representation": "published",
+      "bytes": 658197,
+      "pages": 10,
+      "sha256": "f22074d53b73876d7c0c898d789a6f3830112e07880df815936b0d7c8b5094d1",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733558"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-distributed-model-checking-on-graphs-of-bounded-treedepth-2024-conference-published.pdf",
+      "representation": "published",
+      "bytes": 466609,
+      "pages": 4,
+      "sha256": "bff11a5db0150541f7ed179a4d8facd7d39a916eb3e427e1464f383a234ff4fa",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3662158.3662793"
+      ]
+    },
+    {
+      "path": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-2024-conference-published.pdf",
+      "representation": "published",
+      "bytes": 1002942,
+      "pages": 20,
+      "sha256": "0b0b38c29572e04ee435a9907b5fac01b944293c98b61099c445bc8240d2916e",
+      "versions": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.25"
+      ]
     }
   ]
 }

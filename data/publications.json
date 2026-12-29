@@ -190,6 +190,10 @@
         "url": "https://doi.org/10.1145/3798129.3800849"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2411.14825"
+      },
+      {
         "label": "PDF (published version)",
         "url": "papers/what-can-be-computed-locally-revisited-first-order-logic-on-sparse-graphs-in-distributed-computing-2026-conference-published.pdf"
       }
@@ -351,8 +355,8 @@
         "url": "https://arxiv.org/abs/2504.21620"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/deterministic-distributed-dfs-via-cycle-separators-in-planar-graphs-arxiv-2504.21620.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/deterministic-distributed-dfs-via-cycle-separators-in-planar-graphs-2025-conference-published.pdf"
       }
     ]
   },
@@ -456,8 +460,8 @@
         "url": "https://arxiv.org/abs/2405.03321"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-2024-conference-published.pdf"
       }
     ]
   },
@@ -477,8 +481,8 @@
         "url": "https://arxiv.org/abs/2405.03321"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/brief-announcement-distributed-model-checking-on-graphs-of-bounded-treedepth-2024-conference-published.pdf"
       }
     ]
   },
@@ -1101,7 +1105,7 @@
   {
     "title": "Compact Distributed Certification of Planar Graphs",
     "authors": "Laurent Feuilloley, Pierre Fraigniaud, Pedro Montealegre, Ivan Rapaport, Éric Rémila, and Ioan Todinca",
-    "venue": ". 39th ACM Symposium on Principles of Distributed Computing - PODC 2020 - Online",
+    "venue": "39th ACM Symposium on Principles of Distributed Computing - PODC 2020 - Online",
     "year": 2020,
     "kind": "Conference",
     "links": [
