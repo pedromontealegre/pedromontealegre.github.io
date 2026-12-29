@@ -1140,6 +1140,36 @@
       "versions": [
         "https://doi.org/10.1016/j.physa.2019.123713"
       ]
+    },
+    {
+      "path": "papers/distributed-treewidth-computation-and-courcelle-s-theorem-in-the-congest-model-2026-conference-published.pdf",
+      "representation": "published",
+      "bytes": 654100,
+      "pages": 11,
+      "sha256": "e5a64d535027e63006bdb931af6f0febc57eead85eadb0c10dc93b19874e1100",
+      "versions": [
+        "https://doi.org/10.1145/3796701.3815924"
+      ]
+    },
+    {
+      "path": "papers/what-can-be-computed-locally-revisited-first-order-logic-on-sparse-graphs-in-distributed-computing-2026-conference-published.pdf",
+      "representation": "published",
+      "bytes": 690285,
+      "pages": 12,
+      "sha256": "9f9c909dfd95131ac2dabf6dcbdce3161254a9a148d2440adb07d3dc1f1b7d51",
+      "versions": [
+        "https://doi.org/10.1145/3798129.3800849"
+      ]
+    },
+    {
+      "path": "papers/complexity-of-the-freezing-majority-rule-with-l-shaped-neighborhoods-2026-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1880595,
+      "pages": 11,
+      "sha256": "34bda13d69b4173e2bd4039b20e75ae1ed43321e60d0314e0aac3a792da7f403",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2026.115938"
+      ]
     }
   ]
 }

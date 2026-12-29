@@ -122,7 +122,7 @@ abstract links remain useful version references; downloads use local copies.
 The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-The current inventory has 113 local PDFs, including older URLs retained unchanged
+The current inventory has 116 local PDFs, including older URLs retained unchanged
 for compatibility. The author's Archivo.zip supplies preferred downloads for 35
 bibliographic versions: 24 publisher PDFs and 11 author manuscripts. Published
 copies take precedence over manuscript alternatives of the same publication;
@@ -133,19 +133,25 @@ conference manuscript download is omitted from a grouped entry when its final
 journal PDF is available above; its bibliographic reference remains visible.
 The ZIP contains 49 PDF entries (40 distinct contents); duplicate copies and older
 manuscript revisions do not override the corresponding final copies. Original
-bytes are preserved. Five subsequent author-supplied publisher PDFs complete
+bytes are preserved. Eight subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity
 of the asynchronous prediction of the majority automata), and Physica A 2020
-(Competing activists—Political polarization). The PODC 2016 title is corrected
+(Competing activists—Political polarization), PODC 2026 (Distributed Treewidth
+Computation and Courcelle’s Theorem), STOC 2026 (What Can Be Computed Locally
+Revisited), and TCS 2026 (Complexity of the freezing majority rule with L-shaped
+neighborhoods). The PODC 2016 title is corrected
 from the PDF. That BA is a secondary reference within a selected journal work;
-works whose only publication is a BA remain excluded from Selected. Five subsequent author-supplied publisher PDFs complete
+works whose only publication is a BA remain excluded from Selected. Eight subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity
 of the asynchronous prediction of the majority automata), and Physica A 2020
-(Competing activists—Political polarization). The PODC 2016 title is corrected
+(Competing activists—Political polarization), PODC 2026 (Distributed Treewidth
+Computation and Courcelle’s Theorem), STOC 2026 (What Can Be Computed Locally
+Revisited), and TCS 2026 (Complexity of the freezing majority rule with L-shaped
+neighborhoods). The PODC 2016 title is corrected
 from the PDF. That BA is a secondary reference within a selected journal work;
 works whose only publication is a BA remain excluded from Selected. Do not replace these author-supplied files with arXiv copies.
 
