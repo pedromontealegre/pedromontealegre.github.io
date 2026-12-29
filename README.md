@@ -85,6 +85,11 @@ from the user's Google Sites profile on 2026-10-19, displayed without modificati
 
 Edit publication metadata in `data/publications.json` (one record per published/accepted
 version or standalone preprint). Keep bibliographic references and primary URLs;
+Use full journal names in venue references (for example Journal of Cellular
+Automata and International Journal of Unconventional Computing), and spell out
+words such as International Conference and International Colloquium. Retain
+official acronyms such as ACM, SIAM, PODC and DISC. Do not reintroduce abbreviated
+journal titles when importing bibliography metadata.
 Label links to arXiv abstract pages as `arXiv` in both languages; keep Preprint
 as the bibliographic type and keep local PDF version labels distinct.
 When a reference already links to arXiv, hide its PDF (preprint) download,

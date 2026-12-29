@@ -139,7 +139,7 @@
   {
     "title": "On the complexity of freezing automata networks of bounded pathwidth.",
     "authors": "Eric Goles, Pedro Montealegre, Martín Ríos-Wilson, Guillaume Theyssier",
-    "venue": "Nat. Comput. 25(1): 1 (2026)",
+    "venue": "Natural Computing 25(1): 1 (2026)",
     "year": 2026,
     "kind": "Journal",
     "links": [
@@ -160,7 +160,7 @@
   {
     "title": "Complexity of the freezing majority rule with L-shaped neighborhoods.",
     "authors": "Pablo Concha-Vega, Eric Goles, Pedro Montealegre, Kévin Perrot",
-    "venue": "Theor. Comput. Sci. 1075: 115938 (2026)",
+    "venue": "Theoretical Computer Science 1075: 115938 (2026)",
     "year": 2026,
     "kind": "Journal",
     "links": [
@@ -510,7 +510,7 @@
   {
     "title": "Local Certification of Majority Dynamics.",
     "authors": "Diego Maldonado, Pedro Montealegre, Martín Ríos-Wilson, and Guillaume Theyssier",
-    "venue": "49th Int. Conf on Current Trends in Theory and Practice of Computer Science - SOFSEM 2024 - Cochem, Germany",
+    "venue": "49th International Conference on Current Trends in Theory and Practice of Computer Science - SOFSEM 2024 - Cochem, Germany",
     "year": 2024,
     "kind": "Conference",
     "links": [
@@ -721,7 +721,7 @@
   {
     "title": "Computational Complexity of Biased Diffusion-Limited Aggregation.",
     "authors": "Nicolas Bitar, Eric Goles, Pedro Montealegre",
-    "venue": "SIAM J. Discret. Math. 36(1): 823-866 (2022)",
+    "venue": "SIAM Journal on Discrete Mathematics 36(1): 823-866 (2022)",
     "year": 2022,
     "kind": "Journal",
     "links": [
@@ -893,7 +893,7 @@
   {
     "title": "Generating Boolean Functions on Totalistic Automata Networks.",
     "authors": "Eric Goles, Andrew Adamatzky, Pedro Montealegre, Martín Ríos Wilson",
-    "venue": "Int. J. Unconv. Comput. 16(4): 343-391 (2021)",
+    "venue": "International Journal of Unconventional Computing 16(4): 343-391 (2021)",
     "year": 2021,
     "kind": "Journal",
     "links": [
@@ -952,7 +952,7 @@
   {
     "title": "Computational Complexity of the Stability Problem for Elementary Cellular Automata.",
     "authors": "Eric Goles, Fabiola Lobos, Pedro Montealegre, Eurico L. P. Ruivo, Pedro P. B. de Oliveira",
-    "venue": "J. Cellular Automata 15(4): 261-304 (2020)",
+    "venue": "Journal of Cellular Automata 15(4): 261-304 (2020)",
     "year": 2020,
     "kind": "Journal",
     "links": [
@@ -1185,7 +1185,7 @@
   {
     "title": "Mining a Class of Decision Problems for One-dimensional Cellular Automata.",
     "authors": "Fabiola Lobos, Eric Goles, Eurico L. P. Ruivo, Pedro P. B. de Oliveira, Pedro Montealegre",
-    "venue": "J. Cellular Automata 13(5-6): 393-405 (2018)",
+    "venue": "Journal of Cellular Automata 13(5-6): 393-405 (2018)",
     "year": 2018,
     "kind": "Journal",
     "links": [
@@ -1253,7 +1253,7 @@
   {
     "title": "Two Rounds Are Enough for Reconstructing Any Graph (Class) in the Congested Clique Model.",
     "authors": "Pedro Montealegre, Sebastian Perez-Salazar, Ivan Rapaport, Ioan Todinca",
-    "venue": "25th Int. Col. on Struc. Info. and Communication Complexity - SIROCCO 2018 - Ma'ale HaHamisha, Israel",
+    "venue": "25th International Colloquium on Structural Information and Communication Complexity - SIROCCO 2018 - Ma'ale HaHamisha, Israel",
     "year": 2018,
     "kind": "Conference",
     "links": [
