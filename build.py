@@ -123,8 +123,6 @@ def publication_section(section_id, title, groups, preprint=False, selected_urls
     years = sorted({v['year'] for _, versions in groups for v in versions}, reverse=True)
     kind_filter = '' if preprint else '<label>Publication type<select id="kind"><option value="">All types</option><option value="Journal">Journal</option><option value="Conference">Conference</option></select></label>'
     years_filter = f'<label>Year<select id="{prefix}year"><option value="">All years</option>' + ''.join(f'<option>{year}</option>' for year in years) + '</select></label>'
-    note = 'Published and accepted papers. Journal and conference versions of the same work are grouped together.'
-    profile = '' if preprint else f'<p>{link("https://dblp.org/pid/135/8022.html", "DBLP profile")}</p>'
     list_id = 'preprint-list' if preprint else 'publication-list'
     noun = 'preprints' if preprint else 'publications'
     view_controls = '' if preprint else '''<div class="publication-view" role="group" aria-label="Publication view" hidden>
@@ -132,18 +130,17 @@ def publication_section(section_id, title, groups, preprint=False, selected_urls
     <button type="button" id="view-all" aria-pressed="false" aria-controls="publication-list">All publications</button>
   </div>'''
     return f'''<section id="{section_id}">
-  <div class="section-title"><h2>{title}</h2>{profile}</div>
-  <p class="note">{note}</p>
+  <div class="section-title"><h2>{title}</h2></div>
   {view_controls}
   <div class="filters" hidden>
     <label>Search {noun}<input id="{prefix}search" type="search" placeholder="Title, author, venue…"></label>
     {kind_filter}{years_filter}
   </div>
-  <p id="{prefix}result-count" role="status" aria-live="polite"></p>
   <div class="papers" id="{list_id}">
 {chr(10).join(paper(group_id, versions, any(version_url(v) in selected_urls for v in versions)) for group_id, versions in groups)}
   </div>
   <p id="{prefix}empty" class="empty-results" hidden>No {noun} match your search.</p>
+  <p id="{prefix}result-count" role="status" aria-live="polite"></p>
   <div id="{prefix}publication-controls" class="publication-controls" role="group" aria-label="{title} list controls" hidden>
     <button type="button" id="{prefix}show-more" aria-controls="{list_id}">Show more</button>
     <button type="button" id="{prefix}show-all" aria-controls="{list_id}">Show all</button>

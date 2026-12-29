@@ -95,8 +95,7 @@
 </section>
 
 <section id="publications">
-  <div class="section-title"><h2>Publications</h2><p><a href="https://dblp.org/pid/135/8022.html">DBLP profile</a></p></div>
-  <p class="note">Published and accepted papers. Journal and conference versions of the same work are grouped together.</p>
+  <div class="section-title"><h2>Publications</h2></div>
   <div class="publication-view" role="group" aria-label="Publication view" hidden>
     <button type="button" id="view-selected" aria-pressed="true" aria-controls="publication-list">Selected publications</button>
     <button type="button" id="view-all" aria-pressed="false" aria-controls="publication-list">All publications</button>
@@ -105,7 +104,6 @@
     <label>Search publications<input id="search" type="search" placeholder="Title, author, venue…"></label>
     <label>Publication type<select id="kind"><option value="">All types</option><option value="Journal">Journal</option><option value="Conference">Conference</option></select></label><label>Year<select id="year"><option value="">All years</option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option></select></label>
   </div>
-  <p id="result-count" role="status" aria-live="polite"></p>
   <div class="papers" id="publication-list">
 <article class="paper" id="paper-4fadce38c9f0" data-versions="Conference:2027" data-selected="true">
 <div class="paper-year">2027<span>Conference</span></div>
@@ -712,6 +710,7 @@
 </div></article>
   </div>
   <p id="empty" class="empty-results" hidden>No publications match your search.</p>
+  <p id="result-count" role="status" aria-live="polite"></p>
   <div id="publication-controls" class="publication-controls" role="group" aria-label="Publications list controls" hidden>
     <button type="button" id="show-more" aria-controls="publication-list">Show more</button>
     <button type="button" id="show-all" aria-controls="publication-list">Show all</button>

@@ -37,6 +37,9 @@ starts at six works and retains Show more / Show all / Show fewer. Preprints use
 a single native disclosure, closed initially. Opening it reveals all six
 manuscripts without search, filters or pagination. Printing includes every paper. Without JavaScript
 all entries remain readable.
+The Publications heading has no repeated DBLP profile link or explanatory
+paragraph; the profile-level DBLP link remains above. The result count appears
+below the publication list, before its pagination controls, in both views.
 Academic service includes editorial boards, program committees, research evaluation
 and event organization. All journal/conference refereeing was removed from both
 the page and the distributed service dataset at the author's request. Current and
