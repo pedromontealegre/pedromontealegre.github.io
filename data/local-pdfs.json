@@ -1170,6 +1170,26 @@
       "versions": [
         "https://doi.org/10.1016/j.tcs.2026.115938"
       ]
+    },
+    {
+      "path": "papers/compact-distributed-certification-of-geometric-graph-classes-2025-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1325578,
+      "pages": 21,
+      "sha256": "4cc47df56d21f6eaca07fdf94962f0833b8c5c733d11bc258560c1508cbe6f7f",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0022000025000431?via%3Dihub"
+      ]
+    },
+    {
+      "path": "papers/dynamical-stability-of-threshold-networks-over-undirected-signed-graphs-2025-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1148184,
+      "pages": 17,
+      "sha256": "bf2bda9c836ec492253a3ff245a06c2a7b62c552bc3f926ab530f36d9ab8a559",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0304397525001677?via%3Dihub"
+      ]
     }
   ]
 }
