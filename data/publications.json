@@ -1012,6 +1012,10 @@
         "url": "https://doi.org/10.1016/j.jcss.2020.04.004"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1706.03107"
+      },
+      {
         "label": "PDF (author version)",
         "url": "papers/graph-reconstruction-in-the-congested-clique-2020-journal-author-manuscript.pdf"
       }
@@ -1044,6 +1048,10 @@
       {
         "label": "Journal version",
         "url": "https://doi.org/10.1016/j.ic.2020.104535"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1912.02953"
       },
       {
         "label": "PDF (author version)",
