@@ -1211,6 +1211,10 @@
         "url": "https://doi.org/10.1016/j.tcs.2017.11.013"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1607.06911v2"
+      },
+      {
         "label": "PDF (published version)",
         "url": "papers/fixing-improper-colorings-of-graphs-2018-journal-published.pdf"
       }
