@@ -397,8 +397,8 @@
         "url": "https://arxiv.org/abs/2502.13854"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/brief-announcement-strong-and-hiding-distributed-certification-of-k-coloring-arxiv-2502.13854.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/brief-announcement-strong-and-hiding-distributed-certification-of-k-coloring-2025-conference-published.pdf"
       }
     ]
   },
@@ -418,8 +418,8 @@
         "url": "https://arxiv.org/abs/2005.11758"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/on-the-parameterized-complexity-of-freezing-dynamics-arxiv-2005.11758.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/on-the-parameterized-complexity-of-freezing-dynamics-2024-journal-published.pdf"
       }
     ]
   },
@@ -1328,6 +1328,24 @@
       {
         "label": "PDF (published version)",
         "url": "papers/three-notes-on-distributed-property-testing-2017-conference-published.pdf"
+      }
+    ],
+    "related_manuscripts": [
+      {
+        "title": "Distributed Subgraph Detection",
+        "authors": "Pierre Fraigniaud, Pedro Montealegre, Dennis Olivetti, Ivan Rapaport, Ioan Todinca",
+        "year": 2017,
+        "arxiv_id": "1706.03996",
+        "links": [
+          {
+            "label": "arXiv",
+            "url": "https://arxiv.org/abs/1706.03996"
+          },
+          {
+            "label": "PDF (preprint)",
+            "url": "papers/distributed-subgraph-detection-arxiv-1706.03996.pdf"
+          }
+        ]
       }
     ]
   },

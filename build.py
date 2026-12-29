@@ -17,6 +17,7 @@ def read_data(name):
 
 def validate_pdf_downloads(records):
     for record in records:
+        validate_pdf_downloads(record.get('related_manuscripts', []))
         for item in record['links']:
             url = urlsplit(item['url'])
             host = url.hostname or ''
@@ -109,6 +110,14 @@ def paper(group_id, versions, selected=False):
         if links:
             parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in links) + '</p>')
         parts.append('</div>')
+        for manuscript in version.get('related_manuscripts', []):
+            arxiv = manuscript['links'][0]['url']
+            parts.append(f'<div class="paper-version" data-related-manuscript="{escape(arxiv, quote=True)}">')
+            parts.append(f'<p class="version-label">Individual manuscript ({manuscript["year"]})</p>')
+            parts.append(f'<p class="version-title">{link(arxiv, manuscript["title"])}</p>')
+            parts.append(f'<p class="version-authors">{escape(manuscript["authors"])}</p>')
+            parts.append(f'<p class="venue">arXiv:{escape(manuscript["arxiv_id"])}</p>')
+            parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in manuscript['links']) + '</p></div>')
     return '\n'.join([*parts, '</div></article>'])
 
 

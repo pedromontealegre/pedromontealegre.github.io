@@ -78,6 +78,7 @@
         .replace(/^International coordinator\b/, 'Coordinador internacional')
         .replace(/^Journal article \(/, 'Artículo de revista (')
         .replace(/^Conference paper \(/, 'Artículo de congreso (')
+        .replace(/^Individual manuscript \(/, 'Manuscrito individual (')
         .replace(/^Brief announcement \(/, 'Comunicación breve (')
         .replace(/^Accepted at /, 'Aceptado en ')
         .replace(/^Updated (\d+) December (\d+) ·$/, 'Actualizado el $1 de diciembre de $2 ·')

@@ -1240,6 +1240,36 @@
       "versions": [
         "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.25"
       ]
+    },
+    {
+      "path": "papers/distributed-subgraph-detection-arxiv-1706.03996.pdf",
+      "representation": "preprint",
+      "bytes": 461190,
+      "pages": 17,
+      "sha256": "cf944cc4549186415dc36efb83104af7c5214d5bea5b2445bda24a146a08d84d",
+      "versions": [
+        "https://arxiv.org/abs/1706.03996"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-strong-and-hiding-distributed-certification-of-k-coloring-2025-conference-published.pdf",
+      "representation": "published",
+      "bytes": 473314,
+      "pages": 4,
+      "sha256": "54b1f8a71c2a99e338f4e762893abdf78f999d74bcd0f52e8f5e983000981f04",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733546"
+      ]
+    },
+    {
+      "path": "papers/on-the-parameterized-complexity-of-freezing-dynamics-2024-journal-published.pdf",
+      "representation": "published",
+      "bytes": 845896,
+      "pages": 39,
+      "sha256": "06fe7ebd9d1c7868a373f6a12187742ad90f531281dc28798420dcd8ea337c24",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S019688582400037X?via%3Dihub"
+      ]
     }
   ]
 }
