@@ -84,7 +84,9 @@ from the user's Google Sites profile on 2026-10-19, displayed without modificati
 
 Edit publication metadata in `data/publications.json` (one record per published/accepted
 version or standalone preprint). Keep bibliographic references and primary URLs;
-store PDF downloads in `papers/` and use relative links. Do not reintroduce Dropbox
+Label links to arXiv abstract pages as `arXiv` in both languages; keep Preprint
+as the bibliographic type and keep local PDF version labels distinct.
+Store PDF downloads in `papers/` and use relative links. Do not reintroduce Dropbox
 links. `build.py` checks that every PDF download link points to a local PDF.
 `data/local-pdfs.json` records each copy's size, page count, SHA-256, representation
 and associated versions. All 81 records now have a complete local PDF. Keep that
