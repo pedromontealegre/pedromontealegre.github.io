@@ -35,6 +35,13 @@ def link(url, label):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
+def displayed_links(links, preprint=False):
+    has_arxiv = any(urlsplit(item['url']).hostname in ('arxiv.org', 'www.arxiv.org', 'export.arxiv.org') for item in links)
+    if not has_arxiv:
+        return links
+    return [item for item in links if item['label'] != 'PDF (preprint)' and not (preprint and item['label'] == 'PDF')]
+
+
 def title_key(title):
     return ''.join(c for c in unicodedata.normalize('NFKD', title).casefold() if c.isalnum())
 
@@ -107,6 +114,7 @@ def paper(group_id, versions, selected=False):
             # The final journal PDF is above; avoid offering an older manuscript
             # again under its preliminary conference reference.
             links = [item for item in links if item['label'] not in ('PDF (preprint)', 'PDF (author version)')]
+        links = displayed_links(links, preprint=version['kind'] == 'Preprint')
         if links:
             parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in links) + '</p>')
         parts.append('</div>')
@@ -117,7 +125,7 @@ def paper(group_id, versions, selected=False):
             parts.append(f'<p class="version-title">{link(arxiv, manuscript["title"])}</p>')
             parts.append(f'<p class="version-authors">{escape(manuscript["authors"])}</p>')
             parts.append(f'<p class="venue">arXiv:{escape(manuscript["arxiv_id"])}</p>')
-            parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in manuscript['links']) + '</p></div>')
+            parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in displayed_links(manuscript['links'], preprint=True)) + '</p></div>')
     return '\n'.join([*parts, '</div></article>'])
 
 

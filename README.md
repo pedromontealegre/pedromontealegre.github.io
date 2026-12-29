@@ -87,6 +87,10 @@ Edit publication metadata in `data/publications.json` (one record per published/
 version or standalone preprint). Keep bibliographic references and primary URLs;
 Label links to arXiv abstract pages as `arXiv` in both languages; keep Preprint
 as the bibliographic type and keep local PDF version labels distinct.
+When a reference already links to arXiv, hide its PDF (preprint) download,
+including standalone preprints and related manuscripts. Keep their files and
+metadata in the repositories. Publisher PDFs and distinct author-version PDFs
+remain visible. A preprint download without an arXiv link remains available.
 Store PDF downloads in `papers/` and use relative links. Do not reintroduce Dropbox
 links. `build.py` checks that every PDF download link points to a local PDF.
 `data/local-pdfs.json` records each copy's size, page count, SHA-256, representation
@@ -143,7 +147,7 @@ abstract links remain useful version references; downloads use local copies.
 The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-The current inventory has 126 local PDFs, including older URLs retained unchanged
+The current inventory has 129 local PDFs, including older URLs retained unchanged
 for compatibility. The author's Archivo.zip supplies preferred downloads for 35
 bibliographic versions: 24 publisher PDFs and 11 author manuscripts. Published
 copies take precedence over manuscript alternatives of the same publication;
@@ -154,7 +158,7 @@ conference manuscript download is omitted from a grouped entry when its final
 journal PDF is available above; its bibliographic reference remains visible.
 The ZIP contains 49 PDF entries (40 distinct contents); duplicate copies and older
 manuscript revisions do not override the corresponding final copies. Original
-bytes are preserved. Seventeen subsequent author-supplied publisher PDFs complete
+bytes are preserved. Twenty subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity
@@ -171,10 +175,13 @@ PODC 2024 (Brief Announcement: Distributed Model Checking), and DISC 2024
 (Distributed Model Checking on Graphs of Bounded Treedepth), PODC2025
 (Brief Announcement: Strong and Hiding Distributed Certification of k-Coloring),
 and Advances in Applied Mathematics 2024 (On the parameterized complexity of
-freezing dynamics).
+freezing dynamics), Discrete Applied Mathematics 2023 (Local certification of
+graphs with bounded genus), Chaos, Solitons & Fractals 2022 (Majority networks
+and consensus dynamics), and DISC2023 (Distributed Certification for Classes
+of Dense Graphs).
 The PODC 2016 title is corrected
 from the PDF. That BA is a secondary reference within a selected journal work;
-works whose only publication is a BA remain excluded from Selected. Seventeen subsequent author-supplied publisher PDFs complete
+works whose only publication is a BA remain excluded from Selected. Twenty subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
 (Shared vs Private Randomness), Information and Computation 2020 (The complexity

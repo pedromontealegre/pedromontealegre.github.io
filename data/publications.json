@@ -578,8 +578,8 @@
         "url": "https://arxiv.org/abs/2007.08084"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/local-certification-of-graphs-with-bounded-genus-arxiv-2007.08084.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/local-certification-of-graphs-with-bounded-genus-2023-journal-published.pdf"
       }
     ]
   },
@@ -599,8 +599,8 @@
         "url": "https://arxiv.org/abs/2307.14292"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/distributed-certification-for-classes-of-dense-graphs-arxiv-2307.14292.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/distributed-certification-for-classes-of-dense-graphs-2023-conference-published.pdf"
       }
     ]
   },
@@ -675,8 +675,8 @@
         "url": "https://doi.org/10.1016/j.chaos.2022.112697"
       },
       {
-        "label": "PDF (author version)",
-        "url": "papers/majority-networks-and-consensus-dynamics-2022-journal-author-manuscript.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/majority-networks-and-consensus-dynamics-2022-journal-published.pdf"
       }
     ]
   },
@@ -820,6 +820,10 @@
       {
         "label": "Journal version",
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0890540121000791"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1910.10882v1"
       },
       {
         "label": "PDF (published version)",

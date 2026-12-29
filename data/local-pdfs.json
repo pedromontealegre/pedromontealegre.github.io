@@ -1270,6 +1270,36 @@
       "versions": [
         "https://www.sciencedirect.com/science/article/abs/pii/S019688582400037X?via%3Dihub"
       ]
+    },
+    {
+      "path": "papers/local-certification-of-graphs-with-bounded-genus-2023-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1205724,
+      "pages": 28,
+      "sha256": "cdb14cc2e5cda4b84e8ed91778cd9d04cdc28088ae0daf801db0d0a6adfc523e",
+      "versions": [
+        "https://doi.org/10.1016/j.dam.2022.10.004"
+      ]
+    },
+    {
+      "path": "papers/majority-networks-and-consensus-dynamics-2022-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1143912,
+      "pages": 7,
+      "sha256": "626c0aa0fa895a7120ef3b501c609380237228271f1bd7652bec7c38e2cec74a",
+      "versions": [
+        "https://doi.org/10.1016/j.chaos.2022.112697"
+      ]
+    },
+    {
+      "path": "papers/distributed-certification-for-classes-of-dense-graphs-2023-conference-published.pdf",
+      "representation": "published",
+      "bytes": 866385,
+      "pages": 17,
+      "sha256": "e2e659c383d74de9b33e8c5e3bc5d04a9ea134c43a86d2eafce27138db824a37",
+      "versions": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2023.20"
+      ]
     }
   ]
 }
