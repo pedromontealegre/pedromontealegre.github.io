@@ -1190,6 +1190,26 @@
       "versions": [
         "https://www.sciencedirect.com/science/article/abs/pii/S0304397525001677?via%3Dihub"
       ]
+    },
+    {
+      "path": "papers/recognizing-hereditary-properties-in-the-presence-of-byzantine-nodes-2025-conference-published.pdf",
+      "representation": "published",
+      "bytes": 1195222,
+      "pages": 15,
+      "sha256": "e74fdeface98745dbd94c983feeb2ad76c5405e40024c3f0d99a55ec607b748b",
+      "versions": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.26"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-deciding-fo-formulas-efficiently-in-congested-networks-2025-conference-published.pdf",
+      "representation": "published",
+      "bytes": 495412,
+      "pages": 4,
+      "sha256": "6f7d572a863a3d67ee730768def5b1ee9fbb738e692cb81bcc1ed2e919a14520",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733507"
+      ]
     }
   ]
 }
