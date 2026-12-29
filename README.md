@@ -49,7 +49,8 @@ a single native disclosure, closed initially. Opening it reveals all six
 manuscripts without search, filters or pagination. Printing includes every paper. Without JavaScript
 all entries remain readable.
 The Publications heading has no repeated DBLP profile link or explanatory
-paragraph; the profile-level DBLP link remains above. The result count appears
+paragraph; the profile-level DBLP link remains above. Individual publications
+do not display DBLP links. The result count appears
 below the publication list, before its pagination controls, in both views.
 Academic service includes editorial boards, program committees, research evaluation
 and event organization. All journal/conference refereeing was removed from both
@@ -127,7 +128,8 @@ preprints (81 records in total). DBLP confirms 2024 bibliographic data for A Met
 for Distributed Certification and On the parameterized complexity of freezing dynamics.
 Other CV records have not all been independently checked. Each paper now has
 explicit Journal version / Proceedings version references and local PDF links where
-available, plus a DBLP link. The original Google Sites supplied 55 preprint and
+available. Per-publication DBLP links were removed at the author’s request; the
+profile-level link remains. The original Google Sites supplied 55 preprint and
 67 published-version links, associated by title and publication type. PDF copies
 are now hosted directly by each website, including all 22 distinct Dropbox sources
 (one was a shared folder whose matching PDF was extracted unchanged). Public arXiv

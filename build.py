@@ -6,7 +6,7 @@ import json
 import unicodedata
 from html import escape
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 
@@ -106,9 +106,9 @@ def paper(group_id, versions, selected=False):
             # The final journal PDF is above; avoid offering an older manuscript
             # again under its preliminary conference reference.
             links = [item for item in links if item['label'] not in ('PDF (preprint)', 'PDF (author version)')]
-        dblp = version.get('url', 'https://dblp.org/search?q=' + quote(version['title'], safe=''))
-        links = [*links, {'label': 'DBLP', 'url': dblp}]
-        parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in links) + '</p></div>')
+        if links:
+            parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in links) + '</p>')
+        parts.append('</div>')
     return '\n'.join([*parts, '</div></article>'])
 
 
