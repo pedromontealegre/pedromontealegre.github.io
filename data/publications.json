@@ -15,7 +15,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://arxiv.org/pdf/2612.02788"
+        "url": "papers/the-weisfeilerleman-dimension-of-planar-graphs-is-two-arxiv-2612.02788.pdf"
       }
     ]
   },
@@ -35,7 +35,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://arxiv.org/pdf/2612.02322"
+        "url": "papers/is-probability-harder-than-possibility-complexity-dichotomies-in-bootstrap-percolation-arxiv-2612.02322.pdf"
       }
     ]
   },
@@ -53,7 +53,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://arxiv.org/pdf/2611.21511"
+        "url": "papers/lower-bounds-for-the-distributed-computation-of-degeneracy-and-k-core-arxiv-2611.21511.pdf"
       }
     ]
   },
@@ -71,7 +71,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://arxiv.org/pdf/2610.38829"
+        "url": "papers/tight-bounds-for-anonymous-parity-certification-arxiv-2610.38829.pdf"
       }
     ]
   },
@@ -89,7 +89,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://arxiv.org/pdf/2610.23694"
+        "url": "papers/on-the-power-of-alternating-local-certification-with-constant-size-certificates-arxiv-2610.23694.pdf"
       }
     ]
   },
@@ -106,8 +106,8 @@
         "url": "https://arxiv.org/abs/2610.04311"
       },
       {
-        "label": "PDF",
-        "url": "https://arxiv.org/pdf/2610.04311"
+        "label": "PDF (preprint)",
+        "url": "papers/the-two-dimensional-majority-rule-is-p-complete-arxiv-2610.04311.pdf"
       }
     ],
     "venue_url": "https://events.gwdg.de/event/1460/",
@@ -129,6 +129,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2405.03321"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf"
       }
     ]
   },
@@ -146,6 +150,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2511.09297"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-complexity-of-freezing-automata-networks-of-bounded-pathwidth-arxiv-2511.09297.pdf"
       }
     ]
   },
@@ -163,6 +171,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2509.16065"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/complexity-of-the-freezing-majority-rule-with-l-shaped-neighborhoods-arxiv-2509.16065.pdf"
       }
     ]
   },
@@ -178,8 +190,8 @@
         "url": "https://doi.org/10.1145/3798129.3800849"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dim.uchile.cl/~rapaport/stoc26.pdf"
+        "label": "PDF (preprint)",
+        "url": "papers/what-can-be-computed-locally-revisited-first-order-logic-on-sparse-graphs-in-distributed-computing-author-copy.pdf"
       }
     ]
   },
@@ -197,6 +209,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1805.10708"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-treewidth-computation-and-courcelle-s-theorem-in-the-congest-model-arxiv-1805.10708.pdf"
       }
     ]
   },
@@ -211,6 +227,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2609.10289"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/on-the-limits-of-quantum-multiparty-simultaneous-communication-arxiv-2609.10289.pdf"
       }
     ]
   },
@@ -228,6 +248,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2006.16191"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/shared-versus-private-randomness-in-distributed-interactive-proofs-arxiv-2006.16191.pdf"
       }
     ]
   },
@@ -245,6 +269,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2309.04789"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/compact-distributed-certification-of-geometric-graph-classes-arxiv-2309.04789.pdf"
       }
     ]
   },
@@ -260,8 +288,8 @@
         "url": "https://doi.org/10.1007/s11047-024-10002-9"
       },
       {
-        "label": "Preprint",
-        "url": "https://pageperso.lis-lab.fr/kevin.perrot/documents/crossing-moore-HAL.pdf"
+        "label": "PDF (preprint)",
+        "url": "papers/sandpiles-prediction-and-crossover-within-moore-neighborhood-preprint.pdf"
       }
     ]
   },
@@ -279,6 +307,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2309.01854"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/dynamical-stability-of-threshold-networks-over-undirected-signed-graphs-arxiv-2309.01854.pdf"
       }
     ]
   },
@@ -296,6 +328,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2312.07747"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/recognizing-hereditary-properties-in-the-presence-of-byzantine-nodes-arxiv-2312.07747.pdf"
       }
     ]
   },
@@ -313,6 +349,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2504.21620"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/deterministic-distributed-dfs-via-cycle-separators-in-planar-graphs-arxiv-2504.21620.pdf"
       }
     ]
   },
@@ -330,6 +370,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2411.14825"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/brief-announcement-deciding-fo-formulas-efficiently-in-congested-networks-arxiv-2411.14825.pdf"
       }
     ]
   },
@@ -347,6 +391,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2502.13854"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/brief-announcement-strong-and-hiding-distributed-certification-of-k-coloring-arxiv-2502.13854.pdf"
       }
     ]
   },
@@ -364,6 +412,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2005.11758"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-parameterized-complexity-of-freezing-dynamics-arxiv-2005.11758.pdf"
       }
     ]
   },
@@ -381,6 +433,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2112.03195"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/a-meta-theorem-for-distributed-certification-arxiv-2112.03195.pdf"
       }
     ]
   },
@@ -398,6 +454,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2405.03321"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf"
       }
     ]
   },
@@ -415,6 +475,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2405.03321"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf"
       }
     ]
   },
@@ -432,6 +496,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2312.12278"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/the-hardness-of-local-certification-of-finite-state-dynamics-arxiv-2312.12278.pdf"
       }
     ]
   },
@@ -449,6 +517,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2309.01852#:~:text=In%20majority%20voting%20dynamics%2C%20a,election%20between%20two%20possible%20choices."
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/local-certification-of-majority-dynamics-arxiv-2309.01852.pdf"
       }
     ]
   },
@@ -482,7 +554,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://www.dim.uchile.cl/~rapaport/maximal.pdf"
+        "url": "papers/distributed-maximal-independent-set-computation-driven-by-finite-state-dynamics-author-copy.pdf"
       }
     ]
   },
@@ -500,6 +572,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2007.08084"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/local-certification-of-graphs-with-bounded-genus-arxiv-2007.08084.pdf"
       }
     ]
   },
@@ -517,6 +593,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2307.14292"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-certification-for-classes-of-dense-graphs-arxiv-2307.14292.pdf"
       }
     ]
   },
@@ -534,6 +614,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2301.11988"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/energy-efficient-distributed-algorithms-for-synchronous-networks-arxiv-2301.11988.pdf"
       }
     ]
   },
@@ -550,7 +634,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://www.dim.uchile.cl/~rapaport/diffusion.pdf"
+        "url": "papers/a-large-diffusion-and-small-amplification-dynamics-for-density-classification-on-graphs-author-copy.pdf"
       }
     ]
   },
@@ -568,6 +652,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2112.03195"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/a-meta-theorem-for-distributed-certification-arxiv-2112.03195.pdf"
       }
     ]
   },
@@ -581,10 +669,6 @@
       {
         "label": "Journal version",
         "url": "https://doi.org/10.1016/j.chaos.2022.112697"
-      },
-      {
-        "label": "PDF (collection, 28 MB)",
-        "url": "https://industrial.uniandes.edu.co/sites/default/files/Revista9.pdf#page=29"
       }
     ]
   },
@@ -619,6 +703,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2108.03335"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-complexity-of-generalized-q2r-automaton-arxiv-2108.03335.pdf"
       }
     ]
   },
@@ -636,6 +724,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1904.10011"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/computational-complexity-of-biased-diffusion-limited-aggregation-arxiv-1904.10011.pdf"
       }
     ]
   },
@@ -653,6 +745,14 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2208.02640"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/computing-power-of-hybrid-models-in-synchronous-networks-author-copy.pdf"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/computing-power-of-hybrid-models-in-synchronous-networks-arxiv-2208.02640.pdf"
       }
     ]
   },
@@ -670,6 +770,14 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2208.02640"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/computing-power-of-hybrid-models-in-synchronous-networks-arxiv-2208.02640.pdf"
+      },
+      {
+        "label": "PDF",
+        "url": "papers/brief-announcement-computing-power-of-hybrid-models-in-synchronous-networks-author-copy.pdf"
       }
     ]
   },
@@ -687,6 +795,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2112.03206"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/distributed-interactive-proofs-for-the-recognition-of-some-geometric-intersection-graph-classes-arxiv-2112.03206.pdf"
       }
     ]
   },
@@ -702,8 +814,8 @@
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0890540121000791"
       },
       {
-        "label": "Preprint",
-        "url": "https://arxiv.org/pdf/1910.10882.pdf"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-complexity-of-asynchronous-freezing-cellular-automata-arxiv-1910.10882.pdf"
       }
     ]
   },
@@ -719,8 +831,8 @@
         "url": "https://doi.org/10.1016/j.ic.2020.104669"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/paz52c1yinpivns/2020%20-%20The%20role%20of%20randomness%20in%20the%20broadcast%20congested%20clique.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-role-of-randomness-in-the-broadcast-congested-clique-model-preprint.pdf"
       }
     ]
   },
@@ -738,6 +850,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2005.05863"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/compact-distributed-certification-of-planar-graphs-arxiv-2005.05863.pdf"
       }
     ]
   },
@@ -755,6 +871,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2101.04204"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/freezing-sandpiles-and-boolean-threshold-networks-equivalence-and-complexity-arxiv-2101.04204.pdf"
       }
     ]
   },
@@ -772,6 +892,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2107.14799"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/generating-boolean-functions-on-totalistic-automata-networks-arxiv-2107.14799.pdf"
       }
     ]
   },
@@ -789,6 +913,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2012.03185"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/compact-distributed-interactive-proofs-for-the-recognition-of-cographs-and-distance-hereditary-graphs-arxiv-2012.03185.pdf"
       }
     ]
   },
@@ -804,8 +932,8 @@
         "url": "https://link.springer.com/chapter/10.1007/978-3-030-80049-9_24"
       },
       {
-        "label": "Preprint",
-        "url": "https://arxiv.org/pdf/2005.11758.pdf"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-parameterized-complexity-of-freezing-dynamics-arxiv-2005.11758.pdf"
       }
     ]
   },
@@ -821,8 +949,8 @@
         "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-15-number-4-2020/jca-15-4-p-261-304/"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/jhlemk4kqbm01r6/2020%20-%20Computational%20Complexity%20of%20the%20Stability%20Problem%20for%20elementary%20CA.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/computational-complexity-of-the-stability-problem-for-elementary-cellular-automata-preprint.pdf"
       }
     ]
   },
@@ -838,8 +966,8 @@
         "url": "https://doi.org/10.1016/j.jcss.2020.05.006"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/qc639gwimw7uois/2020%20-%20Finding%20Connected%20Secluded%20Subgraphs.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/finding-connected-secluded-subgraphs-preprint.pdf"
       }
     ]
   },
@@ -855,8 +983,8 @@
         "url": "https://www.aimsciences.org/article/doi/10.3934/dcds.2020245"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/im44dym6wsqu0pz/2020%20-%20On%20the%20Efects%20of%20Firing%20Memory%20in%20the%20Dynamics%20of%20Conjunctive%20Networks.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-effects-of-firing-memory-in-the-dynamics-of-conjunctive-networks-preprint.pdf"
       }
     ]
   },
@@ -872,8 +1000,8 @@
         "url": "https://doi.org/10.1016/j.jcss.2020.04.004"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/e3z7nhd7rpl6u3d/2020%20-%20Graph%20Reconstruction%20in%20the%20Congested%20Clique.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/graph-reconstruction-in-the-congested-clique-preprint.pdf"
       }
     ]
   },
@@ -889,8 +1017,8 @@
         "url": "https://doi.org/10.1137/18M1233534"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/2yed83xmmd6ymuz/2020%20-%20The%20Impact%20of%20Locality%20in%20the%20Congested%20Clique%20Model.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-impact-of-locality-in-the-broadcast-congested-clique-model-preprint.pdf"
       }
     ]
   },
@@ -906,8 +1034,8 @@
         "url": "https://doi.org/10.1016/j.ic.2020.104535"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/cd1d6gsl6opeg0j/2020%20-%20On%20the%20Complexity%20of%20the%20Stability%20Problem%20of%20Binary%20Freezing%20Totalistic%20Cellular%20Automata.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-complexity-of-the-stability-problem-of-binary-freezing-totalistic-cellular-automata-preprint.pdf"
       }
     ]
   },
@@ -923,8 +1051,8 @@
         "url": "https://doi.org/10.1016/j.ic.2020.104537"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/6g54qspcooswtrd/2020%20-%20The%20Complexity%20of%20the%20asyncrhonous%20prediction%20of%20the%20majority%20automata.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-complexity-of-the-asynchronous-prediction-of-the-majority-automata-preprint.pdf"
       }
     ]
   },
@@ -940,8 +1068,8 @@
         "url": "https://doi.org/10.1016/j.physa.2019.123713"
       },
       {
-        "label": "Preprint",
-        "url": "https://arxiv.org/pdf/1910.14531.pdf"
+        "label": "PDF (preprint)",
+        "url": "papers/competing-activists-political-polarization-arxiv-1910.14531.pdf"
       }
     ]
   },
@@ -959,6 +1087,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2006.16191"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/shared-versus-private-randomness-in-distributed-interactive-proofs-arxiv-2006.16191.pdf"
       }
     ]
   },
@@ -976,6 +1108,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/2005.05863"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/compact-distributed-certification-of-planar-graphs-arxiv-2005.05863.pdf"
       }
     ]
   },
@@ -991,8 +1127,8 @@
         "url": "https://doi.org/10.1007/s00453-018-0453-2"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/pw3s3h2mpqkg9oy/2019%20-%20Beyond%20Classes%20of%20Graphs%20with%20few%20Minimal%20Separators.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/beyond-classes-of-graphs-with-few-minimal-separators-fpt-results-through-potential-maximal-cliques-preprint.pdf"
       }
     ]
   },
@@ -1008,8 +1144,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-24922-9_16"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/sh/1smmoy94i7r7wxi/AABHfvzTsBYO9N-Cpumk4Al5a?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/on-distributed-merlin-arthur-decision-protocols-preprint.pdf"
       }
     ]
   },
@@ -1027,6 +1163,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1901.09789"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-effects-of-firing-memory-in-the-dynamics-of-conjunctive-networks-arxiv-1901.09789.pdf"
       }
     ]
   },
@@ -1042,8 +1182,8 @@
         "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-13-number-5-6-2018/jca-13-5-6-p-393-405/"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/muqcd2yw0i5kq28/2018%20-%20Mining%20a%20Class%20of%20Decision%20Problems.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/mining-a-class-of-decision-problems-for-one-dimensional-cellular-automata-preprint.pdf"
       }
     ]
   },
@@ -1059,8 +1199,8 @@
         "url": "https://doi.org/10.1016/j.tcs.2017.11.013"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/o9c37kxti67ubu6/2018%20-%20Fixing%20improper%20colorings%20of%20graphs.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/fixing-improper-colorings-of-graphs-preprint.pdf"
       }
     ]
   },
@@ -1076,8 +1216,8 @@
         "url": "https://doi.org/10.1007/s00453-017-0297-1"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/4pu7q94p0h40qkg/2018%20-%20Algorithms%20Parameterized%20by%20Vertex%20Cover%20and%20Modular%20Width.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/algorithms-parameterized-by-vertex-cover-and-modular-width-through-potential-maximal-cliques-preprint.pdf"
       }
     ]
   },
@@ -1093,8 +1233,8 @@
         "url": "https://doi.org/10.1016/j.jcss.2017.07.010"
       },
       {
-        "label": "Preprint",
-        "url": "https://hal.archives-ouvertes.fr/hal-01472161v2/document"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-complexity-of-two-dimensional-signed-majority-cellular-automata-author-copy.pdf"
       }
     ]
   },
@@ -1110,8 +1250,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-01325-7_15"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/9klrn500du9ene2/2018%20-%20Two%20Rounds%20are%20Enough%20for%20Reconstructing.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/two-rounds-are-enough-for-reconstructing-any-graph-class-in-the-congested-clique-model-preprint.pdf"
       }
     ]
   },
@@ -1127,8 +1267,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-77404-6_11"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/smfu39hgnql4kym/2018%20-%20The%20Impact%20of%20Locality%20on%20the%20Detection%20of%20Cycles%20in%20the%20Broadcast%20Congested%20Clique%20Model.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-impact-of-locality-on-the-detection-of-cycles-in-the-broadcast-congested-clique-model-preprint.pdf"
       }
     ]
   },
@@ -1144,8 +1284,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-99813-8_37"
       },
       {
-        "label": "Thesis chapter",
-        "url": "https://theses.univ-orleans.fr/public/2018ORLE2027_vm.pdf#page=123"
+        "label": "Thesis chapter (PDF)",
+        "url": "papers/fast-parallel-algorithms-for-freezing-totalistic-asynchronous-cellular-automata-thesis-chapter.pdf"
       }
     ]
   },
@@ -1161,8 +1301,8 @@
         "url": "https://drops.dagstuhl.de/opus/volltexte/2018/8562/"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/qc639gwimw7uois/2020%20-%20Finding%20Connected%20Secluded%20Subgraphs.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/finding-connected-secluded-subgraphs-preprint.pdf"
       }
     ]
   },
@@ -1179,7 +1319,7 @@
       },
       {
         "label": "PDF",
-        "url": "https://drops.dagstuhl.de/opus/volltexte/2017/7984/pdf/LIPIcs-DISC-2017-15.pdf"
+        "url": "papers/three-notes-on-distributed-property-testing-author-copy.pdf"
       }
     ]
   },
@@ -1195,8 +1335,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-58631-1_9"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/sh9l6epcj6hx9as/2017%20-%20On%20the%20Computational%20Complexity%20of%20the%20Freezing%20Non-strict%20Majority%20Automata.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/on-the-computational-complexity-of-the-freezing-non-strict-majority-automata-preprint.pdf"
       }
     ]
   },
@@ -1212,8 +1352,8 @@
         "url": "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-11-number-5-6-2016/jca-11-5-6-p-497-521/"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/k349y4xznydm2q3/2016%20-%20Naming%20Game%20Automata%20Networks.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/naming-game-automata-networks-preprint.pdf"
       }
     ]
   },
@@ -1229,8 +1369,8 @@
         "url": "https://doi.org/10.1016/j.tcs.2015.09.014"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/mnhn4xvvd9mabcs/2016%20-%20PSPACE-completeness%20of%20majority%20automata%20networks.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/pspace-completeness-of-majority-automata-networks-preprint.pdf"
       }
     ]
   },
@@ -1248,6 +1388,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1602.04095"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/deterministic-graph-connectivity-in-the-broadcast-congested-clique-arxiv-1602.04095.pdf"
       }
     ]
   },
@@ -1282,6 +1426,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1607.04545"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/on-distance-d-independent-set-and-other-problems-in-graphs-with-few-minimal-separators-arxiv-1607.04545.pdf"
       }
     ]
   },
@@ -1297,8 +1445,8 @@
         "url": "https://doi.org/10.1016/j.aam.2014.11.005"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/mwg5t2ccz91ibs8/2015%20-%20The%20Complexity%20of%20the%20majority%20rule%20on%20planar%20graphs.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-complexity-of-the-majority-rule-on-planar-graphs-preprint.pdf"
       }
     ]
   },
@@ -1314,8 +1462,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-662-53174-7_35"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/pw3s3h2mpqkg9oy/2019%20-%20Beyond%20Classes%20of%20Graphs%20with%20few%20Minimal%20Separators.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/beyond-classes-of-graphs-with-few-minimal-separators-fpt-results-through-potential-maximal-cliques-preprint.pdf"
       }
     ]
   },
@@ -1331,8 +1479,8 @@
         "url": "https://doi.org/10.1016/j.tcs.2014.09.010"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/3w7m96xj0qracch/2014%20-%20Computational%20complexity%20of%20threshold%20automata%20networks%20under%20different%20updating%20schemes.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/computational-complexity-of-threshold-automata-networks-under-different-updating-schemes-preprint.pdf"
       }
     ]
   },
@@ -1348,8 +1496,8 @@
         "url": "https://link.springer.com/chapter/10.1007%2F978-3-319-09620-9_8"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/ug6zm2f2ddl15wo/2014%20-%20The%20simultaneous%20number-in-hand%20communication%20model%20for%20networks-%20private%20coins%2C%20public%20coins%20and%20determinism.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-simultaneous-number-in-hand-communication-model-for-networks-private-coins-public-coins-and-determini-preprint.pdf"
       }
     ]
   },
@@ -1367,6 +1515,10 @@
       {
         "label": "Preprint",
         "url": "https://arxiv.org/abs/1404.3882"
+      },
+      {
+        "label": "PDF (preprint)",
+        "url": "papers/algorithms-parameterized-by-vertex-cover-and-modular-width-through-potential-maximal-cliques-arxiv-1404.3882.pdf"
       }
     ]
   },
@@ -1382,8 +1534,8 @@
         "url": "https://doi.org/10.1016/j.tcs.2012.08.001"
       },
       {
-        "label": "Preprint",
-        "url": "https://www.dropbox.com/s/b6i35ntzw21tcgn/2013%20-%20The%20complexity%20of%20the%20bootstraping%20percolation%20and%20other%20problems.pdf?dl=0"
+        "label": "PDF (preprint)",
+        "url": "papers/the-complexity-of-the-bootstrap-percolation-and-other-problems-preprint.pdf"
       }
     ]
   }

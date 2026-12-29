@@ -6,13 +6,28 @@ import json
 import unicodedata
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 
 
 def read_data(name):
     return json.loads((ROOT / 'data' / name).read_text())
+
+
+def validate_pdf_downloads(records):
+    for record in records:
+        for item in record['links']:
+            url = urlsplit(item['url'])
+            host = url.hostname or ''
+            assert not (host == 'dropbox.com' or host.endswith('.dropbox.com')), 'Use a local PDF instead of Dropbox'
+            if 'PDF' not in item['label']:
+                continue
+            path = Path(url.path)
+            assert not url.scheme and not url.netloc and not path.is_absolute(), f'PDF must use a relative path: {item["url"]}'
+            assert path.parts and path.parts[0] == 'papers' and '..' not in path.parts and path.suffix == '.pdf', f'Invalid PDF path: {item["url"]}'
+            with (ROOT / path).open('rb') as stream:
+                assert stream.read(5) == b'%PDF-', f'Invalid PDF file: {path}'
 
 
 def link(url, label):
@@ -186,6 +201,7 @@ def replace_region(html, name, contents):
 
 def main():
     records = read_data('publications.json')
+    validate_pdf_downloads(records)
     groups = bibliography_groups(records, read_data('publication-groups.json'))
     selection = read_data('selected-publications.json')
     selected_urls = {item['version_url'] for item in selection['works']}

@@ -68,7 +68,13 @@ from the user's Google Sites profile on 2026-10-19, displayed without modificati
 ## Editing
 
 Edit publication metadata in `data/publications.json` (one record per published/accepted
-version or standalone preprint). Keep original references and links.
+version or standalone preprint). Keep bibliographic references and primary URLs;
+store PDF downloads in `papers/` and use relative links. Do not reintroduce Dropbox
+links. `build.py` checks that every PDF download link points to a local PDF.
+`data/local-pdfs.json` records each copy's size, page count, SHA-256, representation
+and associated versions, plus the two complete papers still needed. Keep that
+inventory current when adding or replacing files. Original download sources are
+recorded separately in the workspace's coordination notes, outside the published site.
 `data/publication-groups.json` explicitly associates versions by their primary
 publication URL and records the evidence for each relationship. Do not merge
 works merely because their topics or authors are similar. The generator chooses
@@ -88,7 +94,8 @@ as Editor (from 2027). Do not reintroduce refereeing lists. The FONDECYT term wa
 After editing these data, run `python3 build.py` from this directory (Python 3,
 standard library only). It replaces only the BIBLIOGRAPHY and ACADEMIC SERVICE
 marker regions in `index.html`; edit all other sections directly. Regenerate the
-portable ZIP and copy the static runtime files to the Sites dist/ before redeploying.
+portable ZIP and publish the same content to both public repositories. The private
+Sites preview is a separate review copy and can lag the public hosts.
 `style.css` includes responsive and print layouts. `script.js` manages the two
 publication lists and printing. All publications and service entries remain
 readable without JavaScript or external services.
@@ -101,22 +108,28 @@ additional manuscripts is now accepted at STACS 2027; six remain standalone
 preprints (81 records in total). DBLP confirms 2024 bibliographic data for A Meta-Theorem
 for Distributed Certification and On the parameterized complexity of freezing dynamics.
 Other CV records have not all been independently checked. Each paper now has
-explicit Preprint and Journal version / Proceedings version links where available,
-plus a DBLP link. All 55 preprint links and all 67 published-version links from
-Google Sites were preserved and associated by title and publication type.
-Preprint links are also exposed on four entries for the same work in another venue.
-The separate quantum communication preprint links directly to its verified arXiv
-record. Original external URLs were preserved; not every destination was tested
-for current availability. The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
+explicit Journal version / Proceedings version references and local PDF links where
+available, plus a DBLP link. The original Google Sites supplied 55 preprint and
+67 published-version links, associated by title and publication type. PDF copies
+are now hosted directly by each website, including all 22 distinct Dropbox sources
+(one was a shared folder whose matching PDF was extracted unchanged). Public arXiv
+abstract links remain useful version references; downloads use local copies.
+The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-A further search added 19 links: seven published-version links and twelve
-full-text links (seven preprints and five published PDFs). All 74 published-version records
-retain their published-version links; the accepted STACS paper retains its
-preprint/PDF links until a proceedings reference is available. 73 entries have preprint links; seven others have
-published PDF links. A copy of this paper still needs to be supplied:
+The current inventory has 73 local PDFs: 72 full manuscripts/articles and one
+related thesis chapter, covering 79 of the 81 bibliographic version records with
+a complete paper. Versions can share a manuscript, and a few versions have both
+proceedings and preprint copies. Preprints are labeled PDF (preprint), distinct
+from other PDF copies. Two complete papers still need to be supplied:
 
 - Fast-Parallel Algorithms for Freezing Totalistic Asynchronous Cellular Automata (2018).
+- Majority networks and consensus dynamics (2022).
+
+The dead author-page link for Sandpiles prediction and crossover was replaced
+with a verified Research Square preprint (rs-3872054/v1). The first-page-only
+institutional collection previously linked for Majority networks has been removed
+from full-text downloads; it does not contain the complete paper.
 
 The supplied ACRI 2016 volume contains A Fast Parallel Algorithm for the Robust
 Prediction of the Two-Dimensional Strict Majority Automaton, printed pages 166–175
@@ -125,16 +138,16 @@ Prediction of the Two-Dimensional Strict Majority Automaton, printed pages 166�
 The two supplied volume files are byte-identical; the ACRI 2018 paper is not in
 them. A link to chapter 7 of Diego Maldonado’s 2018 thesis (PDF page 123)
 was added as Thesis chapter; its opening explicitly relates its contents to the
-conference publication. This does not replace the separate proceedings PDF,
-which remains pending.
+conference publication. Chapter 7 (PDF pages 123–138) is now a local 16-page
+PDF, labeled Thesis chapter (PDF). Its extracted text is identical to those source
+pages; the file was compacted without image downsampling. This does not replace
+the separate proceedings PDF, which remains pending.
 The user supplied the published PDFs of Symmetrizable Boolean networks and
 Introducing the activity parameter for elementary cellular automata. These are
 stored unchanged in `papers/` and linked as PDF (not Preprint). The former
 replaces the UCLM download link that could not be verified. Title, authors and
-publication metadata were checked from the supplied PDFs. Majority networks and consensus
-dynamics links to page 29 of an institutional PDF collection (28 MB), checked by
-extracting the first page of the article. The manuscript and published-PDF labels
-are kept distinct. Full search details and sources are in the coordination task
+publication metadata were checked from the supplied PDFs. The manuscript,
+published-copy and related-chapter labels are kept distinct. Full search details and sources are in the coordination task
 `complete-documents.md` outside the published site directory.
 On 2026-12-09, the bibliography was reviewed against DBLP and arXiv. Added:
 
@@ -377,8 +390,13 @@ There is no hosting build step. A repository named `pages` gets
 See https://docs.codefloe.com/pages/ and https://docs.codefloe.com/pages/configuration/
 
 The workspace's current remote is `pedromontealegre/cv-and-website` on CodeFloe.
-The GitHub/CodeFloe publication of the academic site is still pending. The existing `pages` branch
-contains a separate workshop; preserve it when deploying this academic site.
+Skydive published the academic site in the dedicated public repositories
+`pedromontealegre/pedromontealegre.github.io` on GitHub (main) and
+`pedromontealegre/pages` on CodeFloe (pages). Their public root URLs were verified:
+https://pedromontealegre.github.io/ and https://pedromontealegre.codefloe.page/.
+Deploy the same updated content, including papers/, to each repository. A site's
+availability does not establish that it already carries the latest revision.
+The `pages` branch of cv-and-website contains a separate workshop; preserve it.
 Do not publish the workspace root:
 it contains coordination files and is not the site directory.
 

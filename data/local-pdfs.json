@@ -1,0 +1,759 @@
+{
+  "updated": "2026-12-29",
+  "copies": [
+    {
+      "path": "papers/a-large-diffusion-and-small-amplification-dynamics-for-density-classification-on-graphs-author-copy.pdf",
+      "representation": "author-copy",
+      "bytes": 1245520,
+      "pages": 16,
+      "sha256": "d8ba43888edb437b420f001af6ba562b6105a97e7d3709e77b533c219c5372d1",
+      "versions": [
+        "https://www.worldscientific.com/doi/10.1142/S0129183123500560"
+      ]
+    },
+    {
+      "path": "papers/a-meta-theorem-for-distributed-certification-arxiv-2112.03195.pdf",
+      "representation": "preprint",
+      "bytes": 341514,
+      "pages": 22,
+      "sha256": "fffd8620d15d322d361ea95285568a934a8f29bf38967a12fe8bc947a3174a3e",
+      "versions": [
+        "https://link.springer.com/article/10.1007/s00453-023-01185-1",
+        "https://link.springer.com/chapter/10.1007/978-3-031-09993-9_7"
+      ]
+    },
+    {
+      "path": "papers/algorithms-parameterized-by-vertex-cover-and-modular-width-through-potential-maximal-cliques-arxiv-1404.3882.pdf",
+      "representation": "preprint",
+      "bytes": 472654,
+      "pages": 18,
+      "sha256": "c0d8cea2d482ced1b7d04df38230cb6e4ef6a07c02d684869410dc3a459fb663",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-08404-6_16"
+      ]
+    },
+    {
+      "path": "papers/algorithms-parameterized-by-vertex-cover-and-modular-width-through-potential-maximal-cliques-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 583305,
+      "pages": 24,
+      "sha256": "a1cc147646485f4aff1c8c55c4a625b417e6908314a9fcf4f71b358fd7929fc2",
+      "versions": [
+        "https://doi.org/10.1007/s00453-017-0297-1"
+      ]
+    },
+    {
+      "path": "papers/beyond-classes-of-graphs-with-few-minimal-separators-fpt-results-through-potential-maximal-cliques-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 468932,
+      "pages": 21,
+      "sha256": "d860941d1b8b7c139029c83c6268bc8da9e4cd54e15870b885a2aca9d27699db",
+      "versions": [
+        "https://doi.org/10.1007/s00453-018-0453-2",
+        "https://link.springer.com/chapter/10.1007%2F978-3-662-53174-7_35"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-computing-power-of-hybrid-models-in-synchronous-networks-author-copy.pdf",
+      "representation": "published",
+      "bytes": 605084,
+      "pages": 3,
+      "sha256": "203e165e403bf2b601ee144e229afa1848f09cd04ad15680653a641a9380de2a",
+      "versions": [
+        "https://drops.dagstuhl.de/opus/volltexte/2022/17234/pdf/LIPIcs-DISC-2022-43.pdf"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-deciding-fo-formulas-efficiently-in-congested-networks-arxiv-2411.14825.pdf",
+      "representation": "preprint",
+      "bytes": 975523,
+      "pages": 87,
+      "sha256": "708d3222043ae28885697b84f2afdbcd91ac7faae08cf916bf679d72c879a500",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733507"
+      ]
+    },
+    {
+      "path": "papers/brief-announcement-strong-and-hiding-distributed-certification-of-k-coloring-arxiv-2502.13854.pdf",
+      "representation": "preprint",
+      "bytes": 1033630,
+      "pages": 53,
+      "sha256": "84076b554b49d4300616913f73b8ae0a4b1045985d038fa8ea737daacf189ded",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733546"
+      ]
+    },
+    {
+      "path": "papers/compact-distributed-certification-of-geometric-graph-classes-arxiv-2309.04789.pdf",
+      "representation": "preprint",
+      "bytes": 890595,
+      "pages": 34,
+      "sha256": "6fe07fa7e8a3b61ddc1c6351b70d96721a01eb0cdf125038ccf41039ef768944",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0022000025000431?via%3Dihub"
+      ]
+    },
+    {
+      "path": "papers/compact-distributed-certification-of-planar-graphs-arxiv-2005.05863.pdf",
+      "representation": "preprint",
+      "bytes": 332585,
+      "pages": 26,
+      "sha256": "e17ed3d43a6e8473830e5a2712e34248dda63fef3beb0fb7b3f2575ad66053aa",
+      "versions": [
+        "https://doi.org/10.1007/s00453-021-00823-w",
+        "https://dl.acm.org/doi/10.1145/3382734.3404505"
+      ]
+    },
+    {
+      "path": "papers/compact-distributed-interactive-proofs-for-the-recognition-of-cographs-and-distance-hereditary-graphs-arxiv-2012.03185.pdf",
+      "representation": "preprint",
+      "bytes": 1073990,
+      "pages": 20,
+      "sha256": "c2b65165c54d5c479bd324a2dcfe7202b38014d24901d42579510444337f99c1",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-030-91081-5_26"
+      ]
+    },
+    {
+      "path": "papers/competing-activists-political-polarization-arxiv-1910.14531.pdf",
+      "representation": "preprint",
+      "bytes": 1872458,
+      "pages": 21,
+      "sha256": "2be116886a9c81c74a8dbfae81587f7a0b8e9da5b75bacf9e35cece115f493f6",
+      "versions": [
+        "https://doi.org/10.1016/j.physa.2019.123713"
+      ]
+    },
+    {
+      "path": "papers/complexity-of-the-freezing-majority-rule-with-l-shaped-neighborhoods-arxiv-2509.16065.pdf",
+      "representation": "preprint",
+      "bytes": 689737,
+      "pages": 17,
+      "sha256": "d563f80d07986e1df1f64d3a80649d6afeaf26ab5b136dbcaeb13a9d4fa0b12f",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2026.115938"
+      ]
+    },
+    {
+      "path": "papers/computational-complexity-of-biased-diffusion-limited-aggregation-arxiv-1904.10011.pdf",
+      "representation": "preprint",
+      "bytes": 769117,
+      "pages": 45,
+      "sha256": "062da0baad2a39fdae3e3ca0187cfe68e23cab7820acf1da065c5ff5eb09cf23",
+      "versions": [
+        "https://epubs.siam.org/doi/abs/10.1137/18M1215815"
+      ]
+    },
+    {
+      "path": "papers/computational-complexity-of-the-stability-problem-for-elementary-cellular-automata-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 479029,
+      "pages": 52,
+      "sha256": "61784330e8feda41225de24f314c6182468b68c03514116455cfd853cbd91aba",
+      "versions": [
+        "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-15-number-4-2020/jca-15-4-p-261-304/"
+      ]
+    },
+    {
+      "path": "papers/computational-complexity-of-threshold-automata-networks-under-different-updating-schemes-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 692486,
+      "pages": 17,
+      "sha256": "9db7916db70a76f0921107bb04b2479e796d52c36752a0d2ad5801bf30b2f774",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2014.09.010"
+      ]
+    },
+    {
+      "path": "papers/computing-power-of-hybrid-models-in-synchronous-networks-arxiv-2208.02640.pdf",
+      "representation": "preprint",
+      "bytes": 948977,
+      "pages": 27,
+      "sha256": "b3009020efabd01ba0123f32e2d923dbde680603775734797efcda05c9a73845",
+      "versions": [
+        "https://drops.dagstuhl.de/opus/volltexte/2023/17640/pdf/LIPIcs-OPODIS-2022-20.pdf",
+        "https://drops.dagstuhl.de/opus/volltexte/2022/17234/pdf/LIPIcs-DISC-2022-43.pdf"
+      ]
+    },
+    {
+      "path": "papers/computing-power-of-hybrid-models-in-synchronous-networks-author-copy.pdf",
+      "representation": "published",
+      "bytes": 851819,
+      "pages": 18,
+      "sha256": "871e30d7a2893a97c0687f11ac44d0ecf611954a86921230934bbb225e81ca35",
+      "versions": [
+        "https://drops.dagstuhl.de/opus/volltexte/2023/17640/pdf/LIPIcs-OPODIS-2022-20.pdf"
+      ]
+    },
+    {
+      "path": "papers/deterministic-distributed-dfs-via-cycle-separators-in-planar-graphs-arxiv-2504.21620.pdf",
+      "representation": "preprint",
+      "bytes": 779316,
+      "pages": 45,
+      "sha256": "9a52a556dd5acd188bf70c4a2a37f4ff742a101a1ec2734b70bd67499d0ee63a",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3732772.3733558"
+      ]
+    },
+    {
+      "path": "papers/deterministic-graph-connectivity-in-the-broadcast-congested-clique-arxiv-1602.04095.pdf",
+      "representation": "preprint",
+      "bytes": 110043,
+      "pages": 5,
+      "sha256": "7431a933d0a2c340edf2c153f305994bf26a9e4a7effd1082449b39948ee8279",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/2933057.2933066"
+      ]
+    },
+    {
+      "path": "papers/distributed-certification-for-classes-of-dense-graphs-arxiv-2307.14292.pdf",
+      "representation": "preprint",
+      "bytes": 1018934,
+      "pages": 36,
+      "sha256": "0d1a2383cd4058a3110bb954c7a27ff5dddb9f057881709932f116ce189ffb5d",
+      "versions": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2023.20"
+      ]
+    },
+    {
+      "path": "papers/distributed-interactive-proofs-for-the-recognition-of-some-geometric-intersection-graph-classes-arxiv-2112.03206.pdf",
+      "representation": "preprint",
+      "bytes": 303448,
+      "pages": 21,
+      "sha256": "38dc5330f2e8a7d251ec7a5960cdad24154bab7ed80d74e57f5b3b87590fa212",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-09993-9_12"
+      ]
+    },
+    {
+      "path": "papers/distributed-maximal-independent-set-computation-driven-by-finite-state-dynamics-author-copy.pdf",
+      "representation": "author-copy",
+      "bytes": 2822239,
+      "pages": 14,
+      "sha256": "d34a8d09c3c2db6e8c2ff10a26b7c7dfa1345fdfad35741ca4f6171b03bad679",
+      "versions": [
+        "https://doi.org/10.1080/17445760.2022.2153248"
+      ]
+    },
+    {
+      "path": "papers/distributed-model-checking-on-graphs-of-bounded-treedepth-arxiv-2405.03321.pdf",
+      "representation": "preprint",
+      "bytes": 915627,
+      "pages": 23,
+      "sha256": "efd810e5b19a39c6ad01ce1c62653285a90af70eeeee6d4dee085ac947d68160",
+      "versions": [
+        "https://doi.org/10.1007/s00453-025-01349-1",
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.25",
+        "https://dl.acm.org/doi/10.1145/3662158.3662793"
+      ]
+    },
+    {
+      "path": "papers/distributed-treewidth-computation-and-courcelle-s-theorem-in-the-congest-model-arxiv-1805.10708.pdf",
+      "representation": "preprint",
+      "bytes": 1007211,
+      "pages": 58,
+      "sha256": "821f4e85ea449c1d6ebbff4c2a487d342ddd494484b82ee8aa979df95f545ce6",
+      "versions": [
+        "https://doi.org/10.1145/3796701.3815924"
+      ]
+    },
+    {
+      "path": "papers/dynamical-stability-of-threshold-networks-over-undirected-signed-graphs-arxiv-2309.01854.pdf",
+      "representation": "preprint",
+      "bytes": 923087,
+      "pages": 30,
+      "sha256": "59d954b6f93d3d5a5397ecb1447fca7aac5d801b844d48ea880663fa8647a024",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0304397525001677?via%3Dihub"
+      ]
+    },
+    {
+      "path": "papers/energy-efficient-distributed-algorithms-for-synchronous-networks-arxiv-2301.11988.pdf",
+      "representation": "preprint",
+      "bytes": 283902,
+      "pages": 20,
+      "sha256": "c6de08784c3de06d50c59f264fdd82dfad578a7caf8a5dcd5b168ae8eea3c7e2",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-32733-9_21"
+      ]
+    },
+    {
+      "path": "papers/fast-parallel-algorithms-for-freezing-totalistic-asynchronous-cellular-automata-thesis-chapter.pdf",
+      "representation": "related-thesis-chapter",
+      "bytes": 213625,
+      "pages": 16,
+      "sha256": "bc1dc49bc22ecab46fb751a8d7c32b184860c6b28a1f1766945da1a89565b1a4",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-99813-8_37"
+      ]
+    },
+    {
+      "path": "papers/finding-connected-secluded-subgraphs-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 496446,
+      "pages": 44,
+      "sha256": "3f391f7263b0e0da3b55823ae310e5c898cd73f864a957d4d882e89d72e2056b",
+      "versions": [
+        "https://doi.org/10.1016/j.jcss.2020.05.006",
+        "https://drops.dagstuhl.de/opus/volltexte/2018/8562/"
+      ]
+    },
+    {
+      "path": "papers/fixing-improper-colorings-of-graphs-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 488354,
+      "pages": 13,
+      "sha256": "fcb4a0afec76584b4a979a49341c78c9f7385d89454597ecf7ad8942cbcada0e",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2017.11.013"
+      ]
+    },
+    {
+      "path": "papers/freezing-sandpiles-and-boolean-threshold-networks-equivalence-and-complexity-arxiv-2101.04204.pdf",
+      "representation": "preprint",
+      "bytes": 201577,
+      "pages": 19,
+      "sha256": "a2b8751a96a6d49423c071660e54267379da08b82aed19665ca8b149c92d6d6a",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/pii/S0196885820301640?dgcid=author"
+      ]
+    },
+    {
+      "path": "papers/generating-boolean-functions-on-totalistic-automata-networks-arxiv-2107.14799.pdf",
+      "representation": "preprint",
+      "bytes": 1522594,
+      "pages": 44,
+      "sha256": "78e1f75db17dc5eb2d515eab4086b3bb7f795c80d3d01a96ab823049d075d8cb",
+      "versions": [
+        "https://www.oldcitypublishing.com/journals/ijuc-home/ijuc-issue-contents/ijuc-volume-16-number-4-2021/ijuc-16-4-p-343-391/"
+      ]
+    },
+    {
+      "path": "papers/graph-reconstruction-in-the-congested-clique-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 384621,
+      "pages": 40,
+      "sha256": "4736ace6537c1a495ee8f47c403cbaad25595b305571d746a393a538d5769939",
+      "versions": [
+        "https://doi.org/10.1016/j.jcss.2020.04.004"
+      ]
+    },
+    {
+      "path": "papers/introducing-the-activity-parameter-for-elementary-cellular-automata.pdf",
+      "representation": "published",
+      "bytes": 986505,
+      "pages": 16,
+      "sha256": "2d64a9da2e7e4e63cef897a2d95857b3fe72db37834b8e88d35f44a19efba168",
+      "versions": [
+        "https://www.worldscientific.com/doi/abs/10.1142/S0129183122501212"
+      ]
+    },
+    {
+      "path": "papers/is-probability-harder-than-possibility-complexity-dichotomies-in-bootstrap-percolation-arxiv-2612.02322.pdf",
+      "representation": "preprint",
+      "bytes": 468518,
+      "pages": 24,
+      "sha256": "923d4028979e8edb258f13e1e2aaaa40bf6256c7fc933c745e46aeb98220b49b",
+      "versions": [
+        "https://arxiv.org/abs/2612.02322"
+      ]
+    },
+    {
+      "path": "papers/local-certification-of-graphs-with-bounded-genus-arxiv-2007.08084.pdf",
+      "representation": "preprint",
+      "bytes": 4374152,
+      "pages": 39,
+      "sha256": "81818b3024e9c2afef87c100304c4d728a55f6b6b2944581f9195d928f7c532c",
+      "versions": [
+        "https://doi.org/10.1016/j.dam.2022.10.004"
+      ]
+    },
+    {
+      "path": "papers/local-certification-of-majority-dynamics-arxiv-2309.01852.pdf",
+      "representation": "preprint",
+      "bytes": 297870,
+      "pages": 24,
+      "sha256": "b031dc29a37a13b4b90ac171b05cc3733e90caf4dc10bbb0cabe8ce6e7e32b40",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-52113-3_26"
+      ]
+    },
+    {
+      "path": "papers/lower-bounds-for-the-distributed-computation-of-degeneracy-and-k-core-arxiv-2611.21511.pdf",
+      "representation": "preprint",
+      "bytes": 720878,
+      "pages": 28,
+      "sha256": "8bdbbe7081c3a7a3ea17972402d8467b86fe91d0d44c4f8c600e3b6d59f21739",
+      "versions": [
+        "https://arxiv.org/abs/2611.21511"
+      ]
+    },
+    {
+      "path": "papers/mining-a-class-of-decision-problems-for-one-dimensional-cellular-automata-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 78790,
+      "pages": 13,
+      "sha256": "b2af19c07111c01f4299240e66e675438982f5b0f9a85fbf18e5c350cb0d109f",
+      "versions": [
+        "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-13-number-5-6-2018/jca-13-5-6-p-393-405/"
+      ]
+    },
+    {
+      "path": "papers/naming-game-automata-networks-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 1369704,
+      "pages": 25,
+      "sha256": "3e4780db891d1368b6e93602a5611d368ee2ce18376bfbe65d319972bc478319",
+      "versions": [
+        "https://www.oldcitypublishing.com/journals/jca-home/jca-issue-contents/jca-volume-11-number-5-6-2016/jca-11-5-6-p-497-521/"
+      ]
+    },
+    {
+      "path": "papers/on-distance-d-independent-set-and-other-problems-in-graphs-with-few-minimal-separators-arxiv-1607.04545.pdf",
+      "representation": "preprint",
+      "bytes": 414875,
+      "pages": 13,
+      "sha256": "6919e60fa144153995c5dc12500fcf586eaf1c856b97ed4a475fb2ae4f23163c",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-662-53536-3_16"
+      ]
+    },
+    {
+      "path": "papers/on-distributed-merlin-arthur-decision-protocols-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 248611,
+      "pages": 15,
+      "sha256": "7570f1b93c2c290ec1fad01b5c4cbae3e84e9e4f2a9ebadf2330f3b781c46a28",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-030-24922-9_16"
+      ]
+    },
+    {
+      "path": "papers/on-the-complexity-of-asynchronous-freezing-cellular-automata-arxiv-1910.10882.pdf",
+      "representation": "preprint",
+      "bytes": 499861,
+      "pages": 48,
+      "sha256": "8d74f1c5f3f9bdb1a34e1c45ca93a4c61c6e49572ca4807cf802f94e73979c81",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0890540121000791"
+      ]
+    },
+    {
+      "path": "papers/on-the-complexity-of-freezing-automata-networks-of-bounded-pathwidth-arxiv-2511.09297.pdf",
+      "representation": "preprint",
+      "bytes": 277988,
+      "pages": 22,
+      "sha256": "b5a71c8127a734f88a994fbb02b831a3a72536ed411b7ab9fb76d0c536f714e3",
+      "versions": [
+        "https://doi.org/10.1007/s11047-025-10058-1"
+      ]
+    },
+    {
+      "path": "papers/on-the-complexity-of-generalized-q2r-automaton-arxiv-2108.03335.pdf",
+      "representation": "preprint",
+      "bytes": 2776516,
+      "pages": 15,
+      "sha256": "3b4b18400d5ef5191aa7183c76dffbc220b5b7df31068bdf604d3c694e3ae859",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0196885822000392"
+      ]
+    },
+    {
+      "path": "papers/on-the-complexity-of-the-stability-problem-of-binary-freezing-totalistic-cellular-automata-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 595207,
+      "pages": 42,
+      "sha256": "6b488ec29a1202b9585d815bd1d41b06ca477a2b02e65f418d89c68d18a6edc2",
+      "versions": [
+        "https://doi.org/10.1016/j.ic.2020.104535"
+      ]
+    },
+    {
+      "path": "papers/on-the-complexity-of-two-dimensional-signed-majority-cellular-automata-author-copy.pdf",
+      "representation": "preprint",
+      "bytes": 9682853,
+      "pages": 59,
+      "sha256": "cc091d4a79d1e4a8794d45ea505b87c8e28270e13cdc92b9838344e9096ca401",
+      "versions": [
+        "https://doi.org/10.1016/j.jcss.2017.07.010"
+      ]
+    },
+    {
+      "path": "papers/on-the-computational-complexity-of-the-freezing-non-strict-majority-automata-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 431175,
+      "pages": 11,
+      "sha256": "bc0599de6cdaa2b18c3655194382369c9f40df128ff7846c2e9eb29c98be85a7",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-58631-1_9"
+      ]
+    },
+    {
+      "path": "papers/on-the-effects-of-firing-memory-in-the-dynamics-of-conjunctive-networks-arxiv-1901.09789.pdf",
+      "representation": "preprint",
+      "bytes": 290285,
+      "pages": 18,
+      "sha256": "cde66cfb5c67ff751fc7f8d54a94a1310d274c9759d5d3e2c360c55e62f3fca0",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-030-20981-0_1"
+      ]
+    },
+    {
+      "path": "papers/on-the-effects-of-firing-memory-in-the-dynamics-of-conjunctive-networks-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 750245,
+      "pages": 29,
+      "sha256": "f25ad0ecb5cfbbdea676ab135e5dd3d73e5a164fa915f68a71aa759d6d8a1f87",
+      "versions": [
+        "https://www.aimsciences.org/article/doi/10.3934/dcds.2020245"
+      ]
+    },
+    {
+      "path": "papers/on-the-limits-of-quantum-multiparty-simultaneous-communication-arxiv-2609.10289.pdf",
+      "representation": "preprint",
+      "bytes": 709715,
+      "pages": 27,
+      "sha256": "4fa1a7a5c6270e0bb52920238ec2e39fb250bcefbf39ce4c66a2085f9f58456a",
+      "versions": [
+        "https://arxiv.org/abs/2609.10289"
+      ]
+    },
+    {
+      "path": "papers/on-the-parameterized-complexity-of-freezing-dynamics-arxiv-2005.11758.pdf",
+      "representation": "preprint",
+      "bytes": 457730,
+      "pages": 29,
+      "sha256": "02f53d61aa2cb3d289e47f376ce5c6bd1b9f2b3d7dabc0ad7913e8774a9c8141",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S019688582400037X?via%3Dihub",
+        "https://link.springer.com/chapter/10.1007/978-3-030-80049-9_24"
+      ]
+    },
+    {
+      "path": "papers/on-the-power-of-alternating-local-certification-with-constant-size-certificates-arxiv-2610.23694.pdf",
+      "representation": "preprint",
+      "bytes": 766238,
+      "pages": 52,
+      "sha256": "1755f0d7dba3dad1c3a67ec70257a5b3922a969ff7de31c15ba64f20903a2a0f",
+      "versions": [
+        "https://arxiv.org/abs/2610.23694"
+      ]
+    },
+    {
+      "path": "papers/pspace-completeness-of-majority-automata-networks-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 435703,
+      "pages": 11,
+      "sha256": "fc57b8fd7994a93f54206d850928a74db50e9a58bbc68c82f5c833d6a50dd444",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2015.09.014"
+      ]
+    },
+    {
+      "path": "papers/recognizing-hereditary-properties-in-the-presence-of-byzantine-nodes-arxiv-2312.07747.pdf",
+      "representation": "preprint",
+      "bytes": 1044199,
+      "pages": 15,
+      "sha256": "d3a1de03d43c3edcd1598fb71107b662bff825f86a19ad99bdeee206e822f7a5",
+      "versions": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.26"
+      ]
+    },
+    {
+      "path": "papers/robust-prediction-strict-majority-automaton-2016.pdf",
+      "representation": "published",
+      "bytes": 232861,
+      "pages": 10,
+      "sha256": "8f40eaf6a67df859907b8aa3dac7596f1f705971845edf22385fc94d07529130",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-44365-2_16"
+      ]
+    },
+    {
+      "path": "papers/sandpiles-prediction-and-crossover-within-moore-neighborhood-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 938797,
+      "pages": 56,
+      "sha256": "db31af6a8a2733a5e37111512afa1afc44a9110c87007d7e85a2dfc82830cf1a",
+      "versions": [
+        "https://doi.org/10.1007/s11047-024-10002-9"
+      ]
+    },
+    {
+      "path": "papers/shared-versus-private-randomness-in-distributed-interactive-proofs-arxiv-2006.16191.pdf",
+      "representation": "preprint",
+      "bytes": 651512,
+      "pages": 21,
+      "sha256": "5e8366ea457072c608aef6a7f0ffbd53e8f0e1205b74e94478610d9656c1e07c",
+      "versions": [
+        "https://doi.org/10.1007/s00453-024-01288-3",
+        "https://drops.dagstuhl.de/opus/volltexte/2020/13395/"
+      ]
+    },
+    {
+      "path": "papers/symmetrizable-boolean-networks.pdf",
+      "representation": "published",
+      "bytes": 725652,
+      "pages": 18,
+      "sha256": "f3d95243da7e2cf8fccc95ee500bed05ed46a23fd257c2844fec5a9346df5b83",
+      "versions": [
+        "https://www.sciencedirect.com/science/article/pii/S0020025523000828"
+      ]
+    },
+    {
+      "path": "papers/the-complexity-of-the-asynchronous-prediction-of-the-majority-automata-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 495401,
+      "pages": 32,
+      "sha256": "97fdb12c495f88c505f7f8bdd32114f04bade6965c859bd0c7e5b963b463e0ce",
+      "versions": [
+        "https://doi.org/10.1016/j.ic.2020.104537"
+      ]
+    },
+    {
+      "path": "papers/the-complexity-of-the-bootstrap-percolation-and-other-problems-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 653857,
+      "pages": 10,
+      "sha256": "d66a54ce8ed7d3c30ced718a59850a4ea3d18f92da57f4fddf361ebb058911d7",
+      "versions": [
+        "https://doi.org/10.1016/j.tcs.2012.08.001"
+      ]
+    },
+    {
+      "path": "papers/the-complexity-of-the-majority-rule-on-planar-graphs-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 858530,
+      "pages": 13,
+      "sha256": "c9db4dc2d9cb3b40b3ca5c93de3dc7689b9858e2a5717b4e5db13ac9e79a3dbf",
+      "versions": [
+        "https://doi.org/10.1016/j.aam.2014.11.005"
+      ]
+    },
+    {
+      "path": "papers/the-hardness-of-local-certification-of-finite-state-dynamics-arxiv-2312.12278.pdf",
+      "representation": "preprint",
+      "bytes": 256889,
+      "pages": 20,
+      "sha256": "fa5a78d87ef357ca4cd7affece6e1a677c2134137d83dd922b4bf05eb32dcab1",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-55598-5_4"
+      ]
+    },
+    {
+      "path": "papers/the-impact-of-locality-in-the-broadcast-congested-clique-model-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 377104,
+      "pages": 19,
+      "sha256": "1cc39dbbfb22748b5abfc8c00b74324cddabb8423c935f4443ec02b81cbf7000",
+      "versions": [
+        "https://doi.org/10.1137/18M1233534"
+      ]
+    },
+    {
+      "path": "papers/the-impact-of-locality-on-the-detection-of-cycles-in-the-broadcast-congested-clique-model-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 345742,
+      "pages": 13,
+      "sha256": "f0226c812c765a19a23a1652a75d7bbcae15f7bd9e53f37d1fb6fc2177a908c9",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-77404-6_11"
+      ]
+    },
+    {
+      "path": "papers/the-role-of-randomness-in-the-broadcast-congested-clique-model-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 556149,
+      "pages": 27,
+      "sha256": "2ad7d5207853a96a4a59145b1391da5d57317710b7a3d0e9344c7a42ae08a042",
+      "versions": [
+        "https://doi.org/10.1016/j.ic.2020.104669"
+      ]
+    },
+    {
+      "path": "papers/the-simultaneous-number-in-hand-communication-model-for-networks-private-coins-public-coins-and-determini-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 304648,
+      "pages": 13,
+      "sha256": "6a6772b491c7154c4c9521f94f379a3fd960ed27962b5ac9492df0a136e6f44e",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-319-09620-9_8"
+      ]
+    },
+    {
+      "path": "papers/the-two-dimensional-majority-rule-is-p-complete-arxiv-2610.04311.pdf",
+      "representation": "preprint",
+      "bytes": 1041485,
+      "pages": 32,
+      "sha256": "5dad85e2ef840ec1208cb9231eca503d4f916a7595fe79b5c46aa1a66dd33a69",
+      "versions": [
+        "https://arxiv.org/abs/2610.04311"
+      ]
+    },
+    {
+      "path": "papers/the-weisfeilerleman-dimension-of-planar-graphs-is-two-arxiv-2612.02788.pdf",
+      "representation": "preprint",
+      "bytes": 730366,
+      "pages": 74,
+      "sha256": "839920fc33a0b5d094a2104445be95617c1e7ec6c08b605808bb7239fd53dd83",
+      "versions": [
+        "https://arxiv.org/abs/2612.02788"
+      ]
+    },
+    {
+      "path": "papers/three-notes-on-distributed-property-testing-author-copy.pdf",
+      "representation": "published",
+      "bytes": 919664,
+      "pages": 30,
+      "sha256": "389d386b34ebe79af3d30e6c981ba9c8ac30689e598ea279407de0fc7c8f9fbd",
+      "versions": [
+        "https://drops.dagstuhl.de/opus/volltexte/2017/7984/"
+      ]
+    },
+    {
+      "path": "papers/tight-bounds-for-anonymous-parity-certification-arxiv-2610.38829.pdf",
+      "representation": "preprint",
+      "bytes": 474710,
+      "pages": 23,
+      "sha256": "9c6df327598324760a46ebf8d7279a621786ba218c57485d6224111b6f97d989",
+      "versions": [
+        "https://arxiv.org/abs/2610.38829"
+      ]
+    },
+    {
+      "path": "papers/two-rounds-are-enough-for-reconstructing-any-graph-class-in-the-congested-clique-model-preprint.pdf",
+      "representation": "preprint",
+      "bytes": 348775,
+      "pages": 15,
+      "sha256": "f9a691020bcf0c8db3db994b928c62fb9ef4f301355d5386ce1307a4a3165675",
+      "versions": [
+        "https://link.springer.com/chapter/10.1007%2F978-3-030-01325-7_15"
+      ]
+    },
+    {
+      "path": "papers/what-can-be-computed-locally-revisited-first-order-logic-on-sparse-graphs-in-distributed-computing-author-copy.pdf",
+      "representation": "preprint",
+      "bytes": 863177,
+      "pages": 87,
+      "sha256": "77289951449da09674d9837fed2f73bcf234a8e9262b8f018ade52495fa90eb9",
+      "versions": [
+        "https://doi.org/10.1145/3798129.3800849"
+      ]
+    }
+  ],
+  "missing_full_papers": [
+    {
+      "version_url": "https://doi.org/10.1016/j.chaos.2022.112697",
+      "title": "Majority networks and consensus dynamics",
+      "year": 2022,
+      "reason": "Complete PDF not found. The previously linked institutional collection reproduces only its first page; it is not a complete article."
+    },
+    {
+      "version_url": "https://link.springer.com/chapter/10.1007%2F978-3-319-99813-8_37",
+      "title": "Fast-Parallel Algorithms for Freezing Totalistic Asynchronous Cellular Automata.",
+      "year": 2018,
+      "reason": "Separate conference PDF not found. A related thesis chapter is available and labeled separately.",
+      "related_pdf": "papers/fast-parallel-algorithms-for-freezing-totalistic-asynchronous-cellular-automata-thesis-chapter.pdf"
+    }
+  ]
+}
