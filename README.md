@@ -47,8 +47,9 @@ upcoming service (2026/2027) remains visible; earlier years are inside one nativ
 details/summary disclosure labeled 2025 and earlier, closed initially. Empty years
 left after removing refereeing are omitted. The years have ordinary headings and
 spacing, without internal rules that resemble section boundaries. Editorial
-appointments have their actual start periods; the TCS appointment is labeled
-Editor (from 2027), based on the author's update. Printing expands the service-history,
+appointments show their start periods uniformly as (from YEAR), without role
+labels beside the journal names. TCS starts in 2027, as confirmed by the author.
+Printing expands the service-history,
 preprint, project-history and student-history disclosures and restores their states. The FONDECYT Mathematics Evaluation
 Group term remains 2024–2026, previously confirmed by the author.
 Students retain one name and supervision period per line, grouped by program.
@@ -91,8 +92,9 @@ versions of a selected work and rejects a selection containing only BA versions.
 Edit academic service in `data/service.json`; it preserves individual events and
 years rather than summaries. Optional urls maps associate links with a specific
 event year (for example, CLEI/AUTOMATA 2026), avoiding links to that edition on
-2025/2024 entries. Optional board role/period_label fields preserve wording such
-as Editor (from 2027). Do not reintroduce refereeing lists. The FONDECYT term was corrected from the CV typo
+2025/2024 entries. Editorial board entries omit role labels next to journal names
+and use period_label for the uniform wording (from 2027), (from 2026), and
+(from 2018), as explicitly requested by the author. Do not reintroduce refereeing lists. The FONDECYT term was corrected from the CV typo
 204–2026 after the user explicitly confirmed 2024.
 After editing these data, run `python3 build.py` from this directory (Python 3,
 standard library only). It replaces only the BIBLIOGRAPHY and ACADEMIC SERVICE
@@ -249,6 +251,10 @@ is available.
 
 The author reported an editorial appointment at Theoretical Computer Science
 (TCS) from 2027 and program-committee membership at DISC and IPEC in 2027.
+The author subsequently confirmed that the TCS invitation was accepted and the
+2027 appointment agreed. The public Editorial boards list keeps all three journal
+names with (from YEAR) and no adjacent role label, following the author's final
+wording instruction. This replaces the earlier Editor (from 2027) presentation.
 These are author-supplied updates; official web pages were used to verify names
 and event links, not to claim independent verification of future appointments.
 Official links checked and added:

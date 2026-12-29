@@ -2,7 +2,6 @@
   "editorial_boards": [
     {
       "title": "Theoretical Computer Science (TCS)",
-      "role": "Editor",
       "since": 2027,
       "period_label": "from 2027",
       "url": "https://www.sciencedirect.com/journal/theoretical-computer-science"
@@ -10,12 +9,14 @@
     {
       "title": "Natural Computing",
       "since": 2026,
-      "url": "https://link.springer.com/journal/11047"
+      "url": "https://link.springer.com/journal/11047",
+      "period_label": "from 2026"
     },
     {
       "title": "International Journal of Modern Physics C (IJMPC)",
       "since": 2018,
-      "url": "https://www.worldscientific.com/worldscinet/ijmpc"
+      "url": "https://www.worldscientific.com/worldscinet/ijmpc",
+      "period_label": "from 2018"
     }
   ],
   "evaluation_terms": [
