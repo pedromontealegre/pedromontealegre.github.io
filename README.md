@@ -10,6 +10,17 @@ From this directory: `python3 -m http.server 8000` then visit http://localhost:8
 To save a public academic CV, use the Print academic CV button and choose
 Save as PDF. This is an abbreviated academic CV; the private original is not included.
 
+## Languages
+
+The author-approved language selector 🇬🇧 EN / 🇨🇱 ES is in the top navigation row.
+English is the initial language; Spanish uses es-CL. `i18n.js` translates interface
+text while keeping paper titles, author lists, bibliographic references and proper
+names in their original language. It loads before `script.js`, which formats live
+publication counts and pagination in the selected language. Language changes keep
+filters and disclosure states; the selected language is saved in localStorage.
+`?lang=en` or `?lang=es` overrides the saved language for direct links. Without
+JavaScript the complete English content remains readable.
+
 ## Presentation
 
 Keep a sober academic style: descriptive section headings, factual text, ordinary

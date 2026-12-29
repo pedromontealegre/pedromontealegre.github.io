@@ -167,3 +167,10 @@ footer { display: flex; justify-content: space-between; gap: 16px; padding-top: 
   .history-disclosure > summary::-webkit-details-marker { display: none; }
   .teaching-table tr { break-inside: avoid; }
 }
+
+header nav { align-items: center; gap: 0 14px; }
+header nav > a { display: inline-flex; align-items: center; min-height: 44px; }
+.language-switcher { display: flex; flex: 0 0 auto; align-items: center; gap: 2px; margin-left: auto; }
+.language-switcher button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 8px; border-bottom: 2px solid transparent; text-decoration: none; color: var(--muted); font-size: 14px; }
+.language-switcher button[aria-pressed="true"] { border-bottom-color: var(--ink); color: var(--ink); font-weight: 600; }
+.language-switcher button span { font-size: 18px; }

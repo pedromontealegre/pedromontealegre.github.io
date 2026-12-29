@@ -36,7 +36,7 @@ function initializeList(sectionId, prefix, noun) {
     const filtered = search.value.trim() || kind?.value || year.value;
     const visibleNoun = selectedOnly ? 'selected publications' : noun;
     section.querySelector(`#${prefix}result-count`).textContent =
-      `Showing ${shown.length} of ${matchingPapers.length}${filtered ? ' matching' : ''} ${visibleNoun}`;
+      window.SiteI18n.resultCount(shown.length, matchingPapers.length, selectedOnly, filtered);
     if (selectedView) {
       selectedView.setAttribute('aria-pressed', String(selectedOnly));
       allView.setAttribute('aria-pressed', String(!selectedOnly));
@@ -48,8 +48,8 @@ function initializeList(sectionId, prefix, noun) {
     showMore.hidden = remaining <= 0;
     showAll.hidden = remaining <= 0;
     showFewer.hidden = selectedOnly || shown.length <= PAGE_SIZE;
-    showMore.textContent = `Show ${Math.min(PAGE_SIZE, remaining)} more`;
-    showAll.textContent = `Show all ${matchingPapers.length}`;
+    showMore.textContent = window.SiteI18n.showMore(Math.min(PAGE_SIZE, remaining));
+    showAll.textContent = window.SiteI18n.showAll(matchingPapers.length);
   }
 
   function revealPapers(limit) {
@@ -86,6 +86,7 @@ function initializeList(sectionId, prefix, noun) {
     });
     section.querySelector('.publication-view').hidden = false;
   }
+  document.addEventListener('pedro-language-change', renderPapers);
   renderPapers();
 }
 
