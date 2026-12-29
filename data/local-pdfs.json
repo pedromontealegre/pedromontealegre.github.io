@@ -1090,6 +1090,36 @@
       "versions": [
         "https://doi.org/10.1137/18M1233534"
       ]
+    },
+    {
+      "path": "papers/brief-announcement-deterministic-graph-connectivity-in-the-broadcast-congested-clique-2016-conference-published.pdf",
+      "representation": "published",
+      "bytes": 841061,
+      "pages": 3,
+      "sha256": "ca267b0e40f5416e89cf5338facf5ae08f7fa5aa6a5100f9c6aa4d0042d52f5c",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/2933057.2933066"
+      ]
+    },
+    {
+      "path": "papers/compact-distributed-certification-of-planar-graphs-2020-conference-published.pdf",
+      "representation": "published",
+      "bytes": 710074,
+      "pages": 10,
+      "sha256": "0ddc35b4f90ff876fe236e241e36768320b375872eaaed880b6482c83b1e6cbb",
+      "versions": [
+        "https://dl.acm.org/doi/10.1145/3382734.3404505"
+      ]
+    },
+    {
+      "path": "papers/shared-vs-private-randomness-in-distributed-interactive-proofs-2020-conference-published.pdf",
+      "representation": "published",
+      "bytes": 600004,
+      "pages": 13,
+      "sha256": "cc76e3b76de4e6278fdb26effd2d3e98e4ce99fc817226493d6f0c2110557401",
+      "versions": [
+        "https://drops.dagstuhl.de/opus/volltexte/2020/13395/"
+      ]
     }
   ]
 }

@@ -1093,8 +1093,8 @@
         "url": "https://arxiv.org/abs/2006.16191"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/shared-versus-private-randomness-in-distributed-interactive-proofs-arxiv-2006.16191.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/shared-vs-private-randomness-in-distributed-interactive-proofs-2020-conference-published.pdf"
       }
     ]
   },
@@ -1114,8 +1114,8 @@
         "url": "https://arxiv.org/abs/2005.05863"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/compact-distributed-certification-of-planar-graphs-arxiv-2005.05863.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/compact-distributed-certification-of-planar-graphs-2020-conference-published.pdf"
       }
     ]
   },
@@ -1379,7 +1379,7 @@
     ]
   },
   {
-    "title": "Deterministic graph connectivity in the broadcast congested clique.",
+    "title": "Brief Announcement: Deterministic Graph Connectivity in the Broadcast Congested Clique",
     "authors": "Pedro Montealegre, Ioan Todinca",
     "venue": "35th ACM SIGACT-SIGOPS Symposium on Principles of Distributed Computing - PODC 2016 - Chicago, Illinois, USA.",
     "year": 2016,
@@ -1394,8 +1394,8 @@
         "url": "https://arxiv.org/abs/1602.04095"
       },
       {
-        "label": "PDF (preprint)",
-        "url": "papers/deterministic-graph-connectivity-in-the-broadcast-congested-clique-arxiv-1602.04095.pdf"
+        "label": "PDF (published version)",
+        "url": "papers/brief-announcement-deterministic-graph-connectivity-in-the-broadcast-congested-clique-2016-conference-published.pdf"
       }
     ]
   },
