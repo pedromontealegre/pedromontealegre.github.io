@@ -70,6 +70,8 @@ def bibliography_groups(records, definitions):
 
 def paper(group_id, versions, selected=False):
     primary = versions[0]
+    journal_pdf = primary['kind'] == 'Journal' and any(
+        item['label'] == 'PDF (published version)' for item in primary['links'])
     kinds = list(dict.fromkeys(v['kind'] for v in versions))
     attributes = escape(' '.join(f"{v['kind']}:{v['year']}" for v in versions), quote=True)
     parts = [
@@ -100,6 +102,10 @@ def paper(group_id, versions, selected=False):
                 parts.append(f'<p class="version-authors">{escape(version["authors"])}</p>')
             parts.append(f'<p class="venue">{link(version.get("venue_url", url), version["venue"])}</p>')
             links = version['links'] if accepted else version['links'][1:]
+        if journal_pdf and version['kind'] == 'Conference':
+            # The final journal PDF is above; avoid offering an older manuscript
+            # again under its preliminary conference reference.
+            links = [item for item in links if item['label'] not in ('PDF (preprint)', 'PDF (author version)')]
         dblp = version.get('url', 'https://dblp.org/search?q=' + quote(version['title'], safe=''))
         links = [*links, {'label': 'DBLP', 'url': dblp}]
         parts.append('<p class="paper-links">' + ' · '.join(link(x['url'], x['label']) for x in links) + '</p></div>')

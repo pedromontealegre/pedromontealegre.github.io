@@ -76,7 +76,7 @@ version or standalone preprint). Keep bibliographic references and primary URLs;
 store PDF downloads in `papers/` and use relative links. Do not reintroduce Dropbox
 links. `build.py` checks that every PDF download link points to a local PDF.
 `data/local-pdfs.json` records each copy's size, page count, SHA-256, representation
-and associated versions, plus the two complete papers still needed. Keep that
+and associated versions. All 81 records now have a complete local PDF. Keep that
 inventory current when adding or replacing files. Original download sources are
 recorded separately in the workspace's coordination notes, outside the published site.
 `data/publication-groups.json` explicitly associates versions by their primary
@@ -122,14 +122,18 @@ abstract links remain useful version references; downloads use local copies.
 The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-The current inventory has 73 local PDFs: 72 full manuscripts/articles and one
-related thesis chapter, covering 79 of the 81 bibliographic version records with
-a complete paper. Versions can share a manuscript, and a few versions have both
-proceedings and preprint copies. Preprints are labeled PDF (preprint), distinct
-from other PDF copies. Two complete papers still need to be supplied:
-
-- Fast-Parallel Algorithms for Freezing Totalistic Asynchronous Cellular Automata (2018).
-- Majority networks and consensus dynamics (2022).
+The current inventory has 108 local PDFs, including older URLs retained unchanged
+for compatibility. The author's Archivo.zip supplies preferred downloads for 35
+bibliographic versions: 24 publisher PDFs and 11 author manuscripts. Published
+copies take precedence over manuscript alternatives of the same publication;
+conference and journal copies remain distinct. All 81 records now have a complete
+PDF, including Fast-Parallel (2018) and Majority networks (2022). Labels distinguish
+PDF (published version), PDF (author version), and PDF (preprint). An older
+conference manuscript download is omitted from a grouped entry when its final
+journal PDF is available above; its bibliographic reference remains visible.
+The ZIP contains 49 PDF entries (40 distinct contents); duplicate copies and older
+manuscript revisions do not override the corresponding final copies. Original
+bytes are preserved. Do not replace these author-supplied files with arXiv copies.
 
 The dead author-page link for Sandpiles prediction and crossover was replaced
 with a verified Research Square preprint (rs-3872054/v1). The first-page-only
@@ -144,9 +148,9 @@ The two supplied volume files are byte-identical; the ACRI 2018 paper is not in
 them. A link to chapter 7 of Diego Maldonado’s 2018 thesis (PDF page 123)
 was added as Thesis chapter; its opening explicitly relates its contents to the
 conference publication. Chapter 7 (PDF pages 123–138) is now a local 16-page
-PDF, labeled Thesis chapter (PDF). Its extracted text is identical to those source
-pages; the file was compacted without image downsampling. This does not replace
-the separate proceedings PDF, which remains pending.
+PDF. Its extracted text is identical to those source pages; the file was compacted
+without image downsampling. The author has now supplied the separate proceedings
+PDF in Archivo.zip; that complete conference PDF is the preferred download.
 The user supplied the published PDFs of Symmetrizable Boolean networks and
 Introducing the activity parameter for elementary cellular automata. These are
 stored unchanged in `papers/` and linked as PDF (not Preprint). The former
