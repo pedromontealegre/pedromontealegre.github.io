@@ -1120,6 +1120,26 @@
       "versions": [
         "https://drops.dagstuhl.de/opus/volltexte/2020/13395/"
       ]
+    },
+    {
+      "path": "papers/the-complexity-of-the-asynchronous-prediction-of-the-majority-automata-2020-journal-published.pdf",
+      "representation": "published",
+      "bytes": 538166,
+      "pages": 15,
+      "sha256": "43b7bac1e99ddf8b0ec4049e5cf117ab50072686deae0fc2276868a9c741c32a",
+      "versions": [
+        "https://doi.org/10.1016/j.ic.2020.104537"
+      ]
+    },
+    {
+      "path": "papers/competing-activists-political-polarization-2020-journal-published.pdf",
+      "representation": "published",
+      "bytes": 1986845,
+      "pages": 13,
+      "sha256": "6a2598299534c58f3e7f795acbe28abbf41da8e5959337dc7af3e84f5a715dfc",
+      "versions": [
+        "https://doi.org/10.1016/j.physa.2019.123713"
+      ]
     }
   ]
 }

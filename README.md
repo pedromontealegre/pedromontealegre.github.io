@@ -122,7 +122,7 @@ abstract links remain useful version references; downloads use local copies.
 The SIROCCO 2022 version of A Meta-Theorem and its Algorithmica 2024 journal
 version now share a single entry, with both references. Truncated LaTeX title fields
 were corrected using the original website.
-The current inventory has 111 local PDFs, including older URLs retained unchanged
+The current inventory has 113 local PDFs, including older URLs retained unchanged
 for compatibility. The author's Archivo.zip supplies preferred downloads for 35
 bibliographic versions: 24 publisher PDFs and 11 author manuscripts. Published
 copies take precedence over manuscript alternatives of the same publication;
@@ -133,11 +133,21 @@ conference manuscript download is omitted from a grouped entry when its final
 journal PDF is available above; its bibliographic reference remains visible.
 The ZIP contains 49 PDF entries (40 distinct contents); duplicate copies and older
 manuscript revisions do not override the corresponding final copies. Original
-bytes are preserved. Three subsequent author-supplied publisher PDFs complete
+bytes are preserved. Five subsequent author-supplied publisher PDFs complete
 PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
 (Compact Distributed Certification of Planar Graphs), and ISAAC 2020
-(Shared vs Private Randomness). The PODC 2016 title is corrected from the PDF;
-it remains excluded from Selected because it is only a brief announcement. Do not replace these author-supplied files with arXiv copies.
+(Shared vs Private Randomness), Information and Computation 2020 (The complexity
+of the asynchronous prediction of the majority automata), and Physica A 2020
+(Competing activists—Political polarization). The PODC 2016 title is corrected
+from the PDF. That BA is a secondary reference within a selected journal work;
+works whose only publication is a BA remain excluded from Selected. Five subsequent author-supplied publisher PDFs complete
+PODC 2016 (Brief Announcement: Deterministic Graph Connectivity), PODC 2020
+(Compact Distributed Certification of Planar Graphs), and ISAAC 2020
+(Shared vs Private Randomness), Information and Computation 2020 (The complexity
+of the asynchronous prediction of the majority automata), and Physica A 2020
+(Competing activists—Political polarization). The PODC 2016 title is corrected
+from the PDF. That BA is a secondary reference within a selected journal work;
+works whose only publication is a BA remain excluded from Selected. Do not replace these author-supplied files with arXiv copies.
 
 The dead author-page link for Sandpiles prediction and crossover was replaced
 with a verified Research Square preprint (rs-3872054/v1). The first-page-only
