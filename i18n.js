@@ -8,7 +8,7 @@
     'Contact': 'Contacto', 'Associate Professor': 'Profesor asociado',
     'Director of the': 'Director de la carrera de', 'Computer Science': 'Ingeniería en Computer Science',
     'program': '', 'Faculty of Engineering and Sciences': 'Facultad de Ingeniería y Ciencias',
-    'Print academic CV': 'Imprimir CV académico', 'Research areas': 'Áreas de investigación',
+    'Download CV (PDF)': 'Descargar CV (PDF)', 'Research areas': 'Áreas de investigación',
     'Distributed computing': 'Computación distribuida', 'Graph algorithms': 'Algoritmos de grafos',
     'Automata networks': 'Redes de autómatas', 'Academic background': 'Formación académica',
     'PhD in Computer Science, Université d’Orléans, France.': 'Doctorado en Informática, Université d’Orléans, Francia.',

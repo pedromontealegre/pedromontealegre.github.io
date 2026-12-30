@@ -7,6 +7,7 @@ import unicodedata
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
+from cv_builder import build_cv
 
 ROOT = Path(__file__).resolve().parent
 
@@ -242,6 +243,7 @@ def main():
     html = replace_region(html, 'BIBLIOGRAPHY', publication_section('preprints', 'Preprints', preprints, preprint=True) + '\n\n' + publication_section('publications', 'Publications', published, selected_urls=selected_urls))
     html = replace_region(html, 'ACADEMIC SERVICE', service_section(read_data('service.json')))
     html_path.write_text(html)
+    build_cv(ROOT, records, read_data('service.json'), displayed_links)
     accepted_count = sum(r.get('status') == 'Accepted' for r in records)
     print(f'Rendered {len(published)} publications ({len(records) - len(preprints)} version records, {accepted_count} accepted), {len(preprints)} standalone preprints, and academic service.')
 

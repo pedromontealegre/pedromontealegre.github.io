@@ -1,0 +1,21 @@
+{
+  "updated": "30 December 2026",
+  "source_sha256": "b20d2a8ed16bb5dbcd0f76dc5bfe8e5723d89009efc668923e8cb72f0d07a8c4",
+  "tex_sha256": "35662347c012d0748426314f0e5c721e1243d6ed98c4f6c1f9cbe40fb78b0293",
+  "pdf_sha256": "d5e47fdae75cb71ddcc34350f9bad2f9c586b40972c917dd2dc8b2c79448174e",
+  "counts": {
+    "journal_articles": 40,
+    "conference_papers": 34,
+    "accepted_papers": 1,
+    "preprints": 6,
+    "related_manuscripts": 1,
+    "projects": 9,
+    "students": 21,
+    "postdocs": 1,
+    "courses": 8,
+    "visits": 8,
+    "talks": 22,
+    "journal_refereeing": 8,
+    "conference_refereeing": 15
+  }
+}

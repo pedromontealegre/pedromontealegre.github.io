@@ -1,0 +1,207 @@
+{
+  "professional_phone": "+56 2 2331 1058",
+  "additional_keywords": [
+    "Discrete mathematics",
+    "Computational complexity"
+  ],
+  "native_degrees": {
+    "PhD in Computer Science": "Docteur en Informatique",
+    "Engineering degree in Mathematics": "Ingeniero civil matemático"
+  },
+  "visits": [
+    {
+      "institution": "Department of Computer Science, New York University",
+      "dates": "April 2025"
+    },
+    {
+      "institution": "Department of Computer Science, Aalto University",
+      "dates": "December 2024"
+    },
+    {
+      "institution": "IRIF, Université Paris Cité",
+      "dates": "October 2021, October 2022, May 2023, May 2025"
+    },
+    {
+      "institution": "LIS, Université Aix-Marseille",
+      "dates": "July 2023"
+    },
+    {
+      "institution": "LIFO, Université d’Orléans",
+      "dates": "July 2019, October 2021, May 2023"
+    },
+    {
+      "institution": "IMDEA, Madrid",
+      "dates": "July 2022"
+    },
+    {
+      "institution": "Risk Center, ETH Zurich",
+      "dates": "June 2019"
+    },
+    {
+      "institution": "Department of Informatics, University of Bergen",
+      "dates": "November 2016, May 2026"
+    }
+  ],
+  "awards_and_scholarships": [
+    {
+      "period": "2020",
+      "title": "Best Young Researcher 2019 — Universidad Adolfo Ibáñez"
+    },
+    {
+      "period": "2012–2017",
+      "title": "CONICYT — Becas Chile — 72130083"
+    }
+  ],
+  "journal_reviews": [
+    "Journal of the ACM",
+    "SIAM Journal on Discrete Mathematics",
+    "Distributed Computing",
+    "Journal of Computer and System Sciences",
+    "Theoretical Computer Science",
+    "Natural Computing",
+    "Theoretical Informatics and Applications",
+    "International Journal of Modern Physics C"
+  ],
+  "conference_reviews": [
+    {
+      "title": "ACM–SIAM Symposium on Discrete Algorithms (SODA)",
+      "years": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "title": "ACM Symposium on Principles of Distributed Computing (PODC)",
+      "years": [
+        2020,
+        2025,
+        2026
+      ]
+    },
+    {
+      "title": "International Symposium on Distributed Computing (DISC)",
+      "years": [
+        2017,
+        2022,
+        2025,
+        2026
+      ]
+    },
+    {
+      "title": "Annual European Symposium on Algorithms (ESA)",
+      "years": [
+        2019,
+        2025
+      ]
+    },
+    {
+      "title": "International Colloquium on Structural Information and Communication Complexity (SIROCCO)",
+      "years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "title": "International Conference on Principles of Distributed Systems (OPODIS)",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "title": "International Workshop on Graph-Theoretic Concepts in Computer Science (WG)",
+      "years": [
+        2016,
+        2017,
+        2025
+      ]
+    },
+    {
+      "title": "International Computing and Combinatorics Conference (COCOON)",
+      "years": [
+        2025
+      ]
+    },
+    {
+      "title": "Mathematical Foundations of Computer Science (MFCS)",
+      "years": [
+        2024
+      ]
+    },
+    {
+      "title": "Symposium on Theoretical Aspects of Computer Science (STACS)",
+      "years": [
+        2014,
+        2023,
+        2024
+      ]
+    },
+    {
+      "title": "International Symposium on Parameterized and Exact Computation (IPEC)",
+      "years": [
+        2015
+      ]
+    },
+    {
+      "title": "Latin American Symposium in Theoretical Informatics (LATIN)",
+      "years": [
+        2018,
+        2024,
+        2026
+      ]
+    },
+    {
+      "title": "International Conference on Algorithms and Complexity (CIAC)",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "title": "International Workshop on Cellular Automata and Discrete Complex Systems (AUTOMATA)",
+      "years": [
+        2015,
+        2018,
+        2020,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "title": "International Symposium on Stabilization, Safety, and Security of Distributed Systems (SSS)",
+      "years": [
+        2021,
+        2022
+      ]
+    }
+  ],
+  "talks": [
+    "Francophone workshop in Complex Systems and Computation Models (FRAC), 2011, 2013.",
+    "Latin American Symposium on Theoretical Informatics (LATIN), 2012.",
+    "Journées Graphes et Algorithmes (JGA), 2013, 2014, 2015.",
+    "École Jeunes Chercheurs en Informatique Mathématique (EJC-IM), 2013, 2014.",
+    "International Workshop on Cellular Automata and Discrete Complex Systems (AUTOMATA), 2013, 2019.",
+    "Scandinavian Symposium and Workshops on Algorithm Theory (SWAT), 2014.",
+    "International Colloquium on Structural Information and Communication Complexity (SIROCCO), 2014, 2018, 2022.",
+    "Rencontres Francophones sur les Aspects Algorithmiques des Télécom (ALGOTEL), 2015.",
+    "International Workshop on Graph-Theoretic Concepts in Computer Science (WG), 2014, 2015, 2016.",
+    "Workshop on Graph Classes, Optimization, and Width Parameters (GROW), 2015.",
+    "International Conference on Cellular Automata for Research and Industry (ACRI), 2016.",
+    "Workshop on Graph Classes, Optimization, and Width Parameters, Aussois, France, 2016.",
+    "SIAM Conference on Discrete Mathematics (DM16), invited speaker in the symposium Parameterized Algorithms and Graph Decompositions, Atlanta, GA, USA, 2016.",
+    "International Conference in Complex Systems (ICCS), 2018.",
+    "ACM Symposium on Principles of Distributed Computing (PODC), Chicago, IL, USA, 2016.",
+    "The Automata Factory workshop, Santiago, Chile, 2017, 2019, 2020.",
+    "International Workshop on Boolean Networks, Concepción, Chile, 2020.",
+    "ACM Symposium on Principles of Distributed Computing (PODC), online, 2020.",
+    "International Symposium on Distributed Computing (DISC), 2022.",
+    "Workshop on Distributed Algorithms on Realistic Network Models (DARE), during PODC 2021.",
+    "ACM Symposium on Principles of Distributed Computing (PODC), Huatulco, Mexico, 2025.",
+    "ACM Symposium on Theory of Computing (STOC), Salt Lake City, UT, USA, 2026."
+  ]
+}

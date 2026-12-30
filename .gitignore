@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/cv/*.aux
+/cv/*.log
+/cv/*.out
+/cv/*.toc
+/cv/*.fls
+/cv/*.fdb_latexmk
+/cv/*.synctex.gz

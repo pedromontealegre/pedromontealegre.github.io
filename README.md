@@ -7,8 +7,34 @@ build step. All paths are relative.
 ## Preview
 
 From this directory: `python3 -m http.server 8000` then visit http://localhost:8000.
-To save a public academic CV, use the Print academic CV button and choose
-Save as PDF. This is an abbreviated academic CV; the private original is not included.
+The profile’s Download CV (PDF) link opens `cv/pedro-montealegre-cv.pdf`, the full
+English academic CV based on the author’s original LaTeX and current site content.
+The generated, self-contained LaTeX source is `cv/pedro-montealegre-cv.tex`.
+Only professional contact details are public, as explicitly chosen by the author.
+
+## Updating the site and full CV together
+
+Run `python3 build.py` after changing any site content. It regenerates the
+bibliography/service and then the full LaTeX CV and PDF. Building requires Python 3
+and LuaLaTeX (TeX Live: fontspec, Latin Modern, geometry, amssymb, microtype,
+enumitem, needspace, fancyhdr and hyperref); viewing the deployed site needs none
+of these tools. Missing TeX or a compilation error fails the build instead of
+silently leaving an outdated CV.
+
+`cv_builder.py` reads publications and academic service from their shared JSON.
+It reads the profile, education, projects, students, postdocs and courses directly
+from the canonical English HTML sections, including collapsed histories. Keep
+their section IDs and structural classes when changing the layout. CV-only
+academic information from the original document—visits, awards/scholarship,
+journal/conference refereeing and talks—is maintained in `data/cv-details.json`.
+Refereeing remains in the full CV, not the website’s service section.
+
+`cv/manifest.json` records source/TeX/PDF hashes and coverage counts. Unchanged
+inputs reuse the existing PDF; changes in shared content or the generator trigger
+a fresh compilation. Do not maintain another independent bibliography or edit
+only the generated PDF/TeX. Publish every changed CV artifact alongside the site
+on both GitHub and CodeFloe, and refresh the portable ZIP. Never copy the original
+LaTeX’s private contact block or date of birth into public files.
 
 ## Languages
 
@@ -125,13 +151,15 @@ event year (for example, CLEI/AUTOMATA 2026), avoiding links to that edition on
 and use period_label for the uniform wording (from 2027), (from 2026), and
 (from 2018), as explicitly requested by the author. Do not reintroduce refereeing lists. The FONDECYT term was corrected from the CV typo
 204–2026 after the user explicitly confirmed 2024.
-After editing these data, run `python3 build.py` from this directory (Python 3,
-standard library only). It replaces only the BIBLIOGRAPHY and ACADEMIC SERVICE
-marker regions in `index.html`; edit all other sections directly. Regenerate the
+After editing these data, run `python3 build.py` from this directory. Its Python
+code uses the standard library; full CV compilation also requires LuaLaTeX. It
+replaces the BIBLIOGRAPHY and ACADEMIC SERVICE marker regions in `index.html` and
+updates the full CV; edit other page sections directly. Regenerate the
 portable ZIP and publish the same content to both public repositories. The private
 Sites preview is a separate review copy and can lag the public hosts.
-`style.css` includes responsive and print layouts. `script.js` manages the two
-publication lists and printing. All publications and service entries remain
+`style.css` includes responsive and print layouts. `script.js` manages the
+publication list and ordinary browser printing. The CV download is a separate
+full PDF, independent of the selected/filtered page view. All publications and service entries remain
 readable without JavaScript or external services.
 
 Sources: user-supplied CV, existing public website

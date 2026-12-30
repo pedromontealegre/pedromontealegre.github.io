@@ -104,4 +104,3 @@ window.addEventListener('afterprint', () => {
   for (const [details, open] of disclosuresBeforePrint) details.open = open;
   disclosuresBeforePrint = null;
 });
-document.querySelector('#print-cv').addEventListener('click', () => window.print());
