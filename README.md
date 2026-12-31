@@ -11,6 +11,8 @@ The profile’s Download CV (PDF) link opens `cv/pedro-montealegre-cv.pdf`, the 
 English academic CV based on the author’s original LaTeX and current site content.
 The generated, self-contained LaTeX source is `cv/pedro-montealegre-cv.tex`.
 Only professional contact details are public, as explicitly chosen by the author.
+The CV excludes standalone preprints. Accepted conference papers are included in
+the conference list with their acceptance status; website preprints remain available.
 
 ## Updating the site and full CV together
 

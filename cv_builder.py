@@ -230,10 +230,8 @@ Curriculum vitae
         parts.append(r'\end{enumerate}')
 
     section('Publications')
-    publication_list('Preprints', [r for r in records if r['kind'] == 'Preprint'])
-    publication_list('Accepted papers', [r for r in records if r.get('status') == 'Accepted'])
     publication_list('Articles in journals', [r for r in records if r['kind'] == 'Journal'])
-    publication_list('Conference papers', [r for r in records if r['kind'] == 'Conference' and r.get('status') != 'Accepted'])
+    publication_list('Conference papers', [r for r in records if r['kind'] == 'Conference'])
 
     section('Research visits')
     bullets([tex(v['institution'] + ' — ' + v['dates']) for v in extra['visits']])
@@ -282,6 +280,8 @@ Curriculum vitae
 
 
 def build_cv(root, records, service, displayed_links):
+    # The public CV excludes standalone preprints; the website retains them.
+    records = [record for record in records if record['kind'] != 'Preprint']
     root = Path(root)
     shared = shared_content((root / 'index.html').read_text())
     extra = json.loads((root / 'data/cv-details.json').read_text())
@@ -323,7 +323,7 @@ def build_cv(root, records, service, displayed_links):
         tex_path.write_text(source)
         pdf_path.write_bytes(pdf)
     counts = {'journal_articles': sum(r['kind'] == 'Journal' for r in records),
-              'conference_papers': sum(r['kind'] == 'Conference' and r.get('status') != 'Accepted' for r in records),
+              'conference_papers': sum(r['kind'] == 'Conference' for r in records),
               'accepted_papers': sum(r.get('status') == 'Accepted' for r in records),
               'preprints': sum(r['kind'] == 'Preprint' for r in records),
               'related_manuscripts': sum(len(r.get('related_manuscripts', [])) for r in records),

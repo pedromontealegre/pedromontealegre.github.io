@@ -12,6 +12,10 @@
   history from the original CV. Website service omits refereeing at the author's
   request. Include only professional contact details in public source/PDF;
   never include home address, personal email/phone or date of birth.
+- Exclude standalone preprints from the CV, retaining them on the website. Put
+  accepted conference papers in the conference list with acceptance indicated,
+  without a separate accepted-papers section. CV manifest conference totals include
+  accepted entries; accepted_papers is a subset count.
 - The generated PDF is `cv/pedro-montealegre-cv.pdf`; its self-contained LaTeX
   source and source/PDF manifest are beside it. Publish all changed CV artifacts
   along with site changes to both authorized hosts. Follow the workspace's
