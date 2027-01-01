@@ -1,8 +1,8 @@
 {
-  "updated": "31 December 2026",
-  "source_sha256": "86d6879cfd3ff1a62352787b7eda03ad9ceef3b853e76a887b728a144abc2988",
-  "tex_sha256": "0320b324e073b5cdae318c30f18eafc82c6d1a9b78fc5b1bbc30ca3d3dbde89f",
-  "pdf_sha256": "3a9a8e72075f4e1d4031a07a0c4dbc99c8ba2d60d7ddd413b60d25767583a336",
+  "updated": "1 January 2027",
+  "source_sha256": "75421dbd28272a343a26a7532ee6c2bef548073936c828400fd0f364c431367d",
+  "tex_sha256": "17534fc01b89128631ad9752b9151a1edb0e9af79d378d6d196d7d4e99a8aa98",
+  "pdf_sha256": "ca97c6475d834e7533a7298593ee000e61e46a712d70e8b1e8bc4deb4682ac9b",
   "counts": {
     "journal_articles": 40,
     "conference_papers": 35,

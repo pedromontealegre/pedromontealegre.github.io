@@ -65,7 +65,8 @@ font sizes, white background, and no slogans or decorative graphics. Research
 areas shows the three topics in one row on wide screens, separated by middle dots.
 At 760px and below, it shows one topic per line and hides the separators. Never
 leave two topics on one line and the third alone. Academic background uses three
-rows with aligned date and qualification columns; wrapped qualification text stays
+rows in reverse chronological order (most recent first), with aligned date and
+qualification columns; wrapped qualification text stays
 in its own column. Preserve the full text and the line separators used by the CV
 extractor. Research areas has no generic descriptive paragraph.
 The profile includes the program directorship and a larger photo on the left.
