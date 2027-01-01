@@ -62,10 +62,12 @@ JavaScript the complete English content remains readable.
 
 Keep a sober academic style: descriptive section headings, factual text, ordinary
 font sizes, white background, and no slogans or decorative graphics. Research
-areas is a compact list of the three existing topics, separated by middle dots at
-the author's request; decorative separators are hidden from assistive technology. It has no generic descriptive
-paragraphs. This heading is the suggested alternative to Keywords; the academic
-background below remains unchanged.
+areas shows the three topics in one row on wide screens, separated by middle dots.
+At 760px and below, it shows one topic per line and hides the separators. Never
+leave two topics on one line and the third alone. Academic background uses three
+rows with aligned date and qualification columns; wrapped qualification text stays
+in its own column. Preserve the full text and the line separators used by the CV
+extractor. Research areas has no generic descriptive paragraph.
 The profile includes the program directorship and a larger photo on the left.
 Standalone preprints appear before the Publications section, which includes both
 published and accepted work. Publications opens in Selected publications view:
