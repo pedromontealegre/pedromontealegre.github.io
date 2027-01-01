@@ -1,8 +1,17 @@
 'use strict';
 
-// Keep keyboard-focused section links visible in the scrollable navigation.
-document.querySelector('.nav-links').addEventListener('focusin', event => {
-  if (event.target.matches('a')) event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+const siteMenu = document.querySelector('.site-menu');
+siteMenu.addEventListener('click', event => {
+  if (event.target.closest('a')) siteMenu.open = false;
+});
+document.addEventListener('click', event => {
+  if (!siteMenu.contains(event.target)) siteMenu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && siteMenu.open) {
+    siteMenu.open = false;
+    siteMenu.querySelector('summary').focus();
+  }
 });
 
 const PAGE_SIZE = 6;

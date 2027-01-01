@@ -40,12 +40,13 @@ LaTeX’s private contact block or date of birth into public files.
 
 ## Languages
 
-The author-approved language selector 🇬🇧 EN / 🇨🇱 ES is in the top navigation row.
-The section shortcuts omit Research and a separate Preprints item, and use the
-compact label Service / Servicio. Publications / Publicaciones links to #preprints,
-the beginning of the bibliography, above published/accepted work.
-The navigation stays on one row, with compact text/spacing on phones. When the
-section links do not fit, only that group scrolls horizontally; EN/ES stays visible.
+The header has a three-line menu button on the left and 🇬🇧 EN / 🇨🇱 ES on the right.
+The native disclosure menu starts closed on mobile and desktop, and contains six
+section links. Its Publications / Publicaciones link targets #preprints; Research
+and a separate Preprints shortcut are omitted. Service / Servicio is abbreviated.
+The menu opens with a click, Enter or Space; JavaScript closes it after selecting
+a link or clicking outside, and Escape closes it and returns focus to the button.
+Native opening and links remain usable without JavaScript.
 English is the initial language; Spanish uses es-CL. `i18n.js` translates interface
 text while keeping paper titles, author lists, bibliographic references and proper
 names in their original language. It loads before `script.js`, which formats live

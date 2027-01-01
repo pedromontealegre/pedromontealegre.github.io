@@ -51,7 +51,7 @@
     'Thesis chapter (PDF)': 'Capítulo de tesis (PDF)',
     'PDF (published version)': 'PDF (versión publicada)', 'PDF (author version)': 'PDF (versión del autor)',
     'PDF (preprint)': 'PDF (preprint)',
-    'Main navigation': 'Navegación principal', 'Publication view': 'Vista de publicaciones',
+    'Menu': 'Menú', 'Main navigation': 'Navegación principal', 'Publication view': 'Vista de publicaciones',
     'Publications list controls': 'Controles de la lista de publicaciones',
     'Title, author, venue…': 'Título, autor, revista o congreso…',
     'Language': 'Idioma'
