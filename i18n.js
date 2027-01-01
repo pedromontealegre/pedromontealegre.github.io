@@ -4,7 +4,7 @@
   const translations = {
     'Skip to content': 'Ir al contenido',
     'Research': 'Investigación', 'Publications': 'Publicaciones', 'Projects': 'Proyectos',
-    'Students': 'Estudiantes', 'Teaching': 'Docencia', 'Academic service': 'Servicio académico',
+    'Students': 'Estudiantes', 'Teaching': 'Docencia', 'Service': 'Servicio', 'Academic service': 'Servicio académico',
     'Contact': 'Contacto', 'Associate Professor': 'Profesor asociado',
     'Director of the': 'Director de la carrera de', 'Computer Science': 'Ingeniería en Computer Science',
     'program': '', 'Faculty of Engineering and Sciences': 'Facultad de Ingeniería y Ciencias',

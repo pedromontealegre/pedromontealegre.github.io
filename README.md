@@ -41,6 +41,9 @@ LaTeX’s private contact block or date of birth into public files.
 ## Languages
 
 The author-approved language selector 🇬🇧 EN / 🇨🇱 ES is in the top navigation row.
+The section shortcuts omit Preprints and use the compact label Service / Servicio.
+The navigation stays on one row, with compact text/spacing on phones. When the
+section links do not fit, only that group scrolls horizontally; EN/ES stays visible.
 English is the initial language; Spanish uses es-CL. `i18n.js` translates interface
 text while keeping paper titles, author lists, bibliographic references and proper
 names in their original language. It loads before `script.js`, which formats live

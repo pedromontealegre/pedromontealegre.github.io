@@ -15,7 +15,7 @@ button, a, input, select { touch-action: manipulation; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 header, main, footer { width: min(100%, 1040px); margin: 0 auto; padding-right: 32px; padding-left: 32px; }
 header { padding-top: 24px; padding-bottom: 20px; }
-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; }
+nav { display: flex; font-size: 14px; }
 nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .profile { display: grid; grid-template-columns: 280px minmax(0, 1fr); align-items: start; gap: 40px; padding: 24px 0 32px; }
@@ -79,7 +79,6 @@ footer { display: flex; justify-content: space-between; gap: 16px; padding-top: 
 
 @media (max-width: 680px) {
   header, main, footer { padding-right: 20px; padding-left: 20px; }
-  nav { gap: 8px 18px; }
   .profile { grid-template-columns: 200px minmax(0, 1fr); gap: 24px; }
   .portrait { width: 200px; }
   h1 { font-size: 27px; }
@@ -168,9 +167,18 @@ footer { display: flex; justify-content: space-between; gap: 16px; padding-top: 
   .teaching-table tr { break-inside: avoid; }
 }
 
-header nav { align-items: center; gap: 0 14px; }
-header nav > a { display: inline-flex; align-items: center; min-height: 44px; }
+header nav { align-items: center; flex-wrap: nowrap; gap: 14px; }
+.nav-links { display: flex; flex: 1 1 auto; min-width: 0; align-items: center; gap: 14px; overflow-x: auto; scrollbar-width: thin; scroll-padding-inline: 4px; }
+.nav-links > a { display: inline-flex; flex: 0 0 auto; align-items: center; min-height: 44px; white-space: nowrap; }
 .language-switcher { display: flex; flex: 0 0 auto; align-items: center; gap: 2px; margin-left: auto; }
 .language-switcher button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 8px; border-bottom: 2px solid transparent; text-decoration: none; color: var(--muted); font-size: 14px; }
 .language-switcher button[aria-pressed="true"] { border-bottom-color: var(--ink); color: var(--ink); font-weight: 600; }
 .language-switcher button span { font-size: 18px; }
+
+@media (max-width: 680px) {
+  header nav { gap: 8px; font-size: 12px; }
+  .nav-links { gap: 12px; }
+  .language-switcher { gap: 0; }
+  .language-switcher button { gap: 3px; padding-right: 4px; padding-left: 4px; font-size: 12px; }
+  .language-switcher button span { font-size: 16px; }
+}

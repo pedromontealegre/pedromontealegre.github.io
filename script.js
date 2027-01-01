@@ -1,5 +1,10 @@
 'use strict';
 
+// Keep keyboard-focused section links visible in the scrollable navigation.
+document.querySelector('.nav-links').addEventListener('focusin', event => {
+  if (event.target.matches('a')) event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+});
+
 const PAGE_SIZE = 6;
 const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
