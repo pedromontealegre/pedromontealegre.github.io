@@ -41,9 +41,12 @@ LaTeX’s private contact block or date of birth into public files.
 ## Languages
 
 The header has a three-line menu button on the left and 🇬🇧 EN / 🇨🇱 ES on the right.
-The native disclosure menu starts closed on mobile and desktop, and contains six
-section links. Its Publications / Publicaciones link targets #preprints; Research
-and a separate Preprints shortcut are omitted. Service / Servicio is abbreviated.
+The native disclosure menu starts closed on mobile and desktop, and links to all
+nine main sections using their full section titles: Research areas, Preprints,
+Publications, Research projects, Supervised students, Postdoctoral supervision,
+Teaching, Academic service and Contact. Each link targets its own section and uses
+the same Spanish translation as that section. The dropdown scrolls vertically if
+it exceeds the viewport height.
 The menu opens with a click, Enter or Space; JavaScript closes it after selecting
 a link or clicking outside, and Escape closes it and returns focus to the button.
 Native opening and links remain usable without JavaScript.
