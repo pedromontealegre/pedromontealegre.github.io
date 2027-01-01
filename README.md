@@ -41,7 +41,9 @@ LaTeX’s private contact block or date of birth into public files.
 ## Languages
 
 The author-approved language selector 🇬🇧 EN / 🇨🇱 ES is in the top navigation row.
-The section shortcuts omit Preprints and use the compact label Service / Servicio.
+The section shortcuts omit Research and a separate Preprints item, and use the
+compact label Service / Servicio. Publications / Publicaciones links to #preprints,
+the beginning of the bibliography, above published/accepted work.
 The navigation stays on one row, with compact text/spacing on phones. When the
 section links do not fit, only that group scrolls horizontally; EN/ES stays visible.
 English is the initial language; Spanish uses es-CL. `i18n.js` translates interface
